@@ -224,25 +224,48 @@
     .nav-toggle.open span:nth-child(2) { transform: translateY(-3.4px) rotate(-45deg); }
 
     /* ════════════════════════════════════════════════════════════
-       04 · GOLDEN-HOUR MEADOW HERO (Sunset Sky + Rolling Hills + Flowers)
+       04 · JAPANESE GOLDEN-HOUR HERO (Mount Fuji, Sakura & Torii)
     ════════════════════════════════════════════════════════════ */
     #hero {
       position: relative;
-      padding: 128px 0 165px;
+      padding: 128px 0 185px;
       overflow: hidden;
       background:
-        radial-gradient(circle at 74% 34%, rgba(255, 224, 150, 0.65) 0%, rgba(255, 186, 150, 0.28) 26%, transparent 56%),
-        radial-gradient(ellipse 68% 54% at 14% 18%, rgba(255, 206, 214, 0.55), transparent 65%),
-        radial-gradient(ellipse 56% 42% at 50% 82%, rgba(164, 212, 162, 0.36), transparent 65%),
-        linear-gradient(180deg, #fff6ea 0%, #ffe6d6 34%, #f9dce4 64%, #e5f2e0 100%);
+        radial-gradient(circle at 73% 36%, rgba(255, 212, 148, 0.68) 0%, rgba(255, 168, 138, 0.30) 24%, transparent 56%),
+        radial-gradient(ellipse 68% 54% at 14% 16%, rgba(255, 200, 216, 0.56), transparent 65%),
+        radial-gradient(ellipse 56% 44% at 52% 84%, rgba(206, 194, 224, 0.34), transparent 66%),
+        linear-gradient(180deg, #fff8ee 0%, #ffe2cd 36%, #f8d4df 68%, #e9e0f0 100%);
     }
 
-    /* Illustrated Sunset Meadow Backdrop SVG */
+    /* Subtle Japanese washi Seigaiha texture on Hero sky */
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%238c4e64' stroke-width='0.9'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3C/g%3E%3C/svg%3E");
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.3) 55%, transparent 88%);
+      -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.3) 55%, transparent 88%);
+    }
+
+    /* Upper-left delicate sakura branch framing */
+    .sakura-branch-bg {
+      position: absolute;
+      top: 48px; left: -12px;
+      width: min(360px, 42vw);
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.72;
+    }
+
+    /* Illustrated Mount Fuji, Kasumi Clouds & Torii Sunset Backdrop */
     .meadow-backdrop {
       position: absolute;
       left: 0; right: 0; bottom: 0;
       width: 100%;
-      height: 280px;
+      height: 310px;
       z-index: 1;
       pointer-events: none;
     }
@@ -551,13 +574,14 @@
     }
 
     /* ════════════════════════════════════════════════════════════
-       06 · OVERVIEW BENTO — Soft Sunlit Meadow & Blush
+       06 · OVERVIEW BENTO — Soft Washi Seigaiha & Blossom Mist
     ════════════════════════════════════════════════════════════ */
     #overview {
       background:
-        radial-gradient(ellipse 46% 52% at 6% 30%, rgba(162, 208, 152, 0.2), transparent 65%),
-        radial-gradient(ellipse 48% 52% at 94% 70%, rgba(250, 204, 198, 0.26), transparent 65%),
-        linear-gradient(180deg, #f3f8ef 0%, #fffaf5 100%);
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%239b6679' stroke-opacity='0.055' stroke-width='0.9'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse 46% 52% at 6% 30%, rgba(168, 206, 168, 0.18), transparent 65%),
+        radial-gradient(ellipse 48% 52% at 94% 70%, rgba(250, 198, 208, 0.24), transparent 65%),
+        linear-gradient(180deg, #f3eef3 0%, #fffaf5 100%);
     }
     .bento-grid {
       display: grid;
@@ -726,14 +750,15 @@
     .step-hint { font-size: 0.74rem; color: var(--ink-3); margin-top: auto; }
 
     /* ════════════════════════════════════════════════════════════
-       07 · 6-WEEK VERTICAL SHOWCASE (Sticky Side Rail + Pure PDFs)
+       07 · 6-WEEK VERTICAL SHOWCASE — Subtle Japanese Asanoha Paper
     ════════════════════════════════════════════════════════════ */
     #showcase {
       background:
-        radial-gradient(ellipse 42% 36% at 96% 18%, rgba(255, 214, 186, 0.24), transparent 65%),
-        radial-gradient(ellipse 44% 38% at 4% 58%, rgba(196, 224, 190, 0.22), transparent 65%),
-        radial-gradient(ellipse 42% 36% at 92% 86%, rgba(248, 206, 218, 0.24), transparent 65%),
-        linear-gradient(180deg, #fffaf5 0%, #fffdfd 50%, #fff8f2 100%);
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%239c6472' stroke-opacity='0.04' stroke-width='0.8'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Cpath d='M30 0 V60 M0 30 H60 M0 0 L60 60 M60 0 L0 60'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse 42% 36% at 96% 18%, rgba(255, 214, 186, 0.22), transparent 65%),
+        radial-gradient(ellipse 44% 38% at 4% 58%, rgba(196, 224, 190, 0.18), transparent 65%),
+        radial-gradient(ellipse 42% 36% at 92% 86%, rgba(248, 202, 216, 0.22), transparent 65%),
+        linear-gradient(180deg, #fffaf5 0%, #fffdfd 50%, #fff7f2 100%);
       padding: 96px 0 112px;
       border-top: 1px solid var(--border);
     }
@@ -974,13 +999,14 @@
     .w6 { --card-grad: linear-gradient(125deg, #7f4c76 0%, #b47491 100%); --item-grad: linear-gradient(125deg, #7f4c76, #b47491); --step-grad: linear-gradient(90deg, #7f4c76, #b47491); }
 
     /* ════════════════════════════════════════════════════════════
-       08 · RUBRIC SCORECARD — Soft Botanical Summary + Crisp List
+       08 · RUBRIC SCORECARD — Soft Seigaiha & Dusk Summary
     ════════════════════════════════════════════════════════════ */
     #rubric {
       background:
-        radial-gradient(ellipse 52% 48% at 15% 20%, rgba(255, 224, 198, 0.35), transparent 65%),
-        radial-gradient(ellipse 46% 52% at 88% 82%, rgba(204, 228, 196, 0.32), transparent 65%),
-        linear-gradient(180deg, #fff5ee 0%, #f1f7ed 100%);
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%238c4e64' stroke-opacity='0.05' stroke-width='0.9'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse 52% 48% at 15% 20%, rgba(255, 222, 198, 0.34), transparent 65%),
+        radial-gradient(ellipse 46% 52% at 88% 82%, rgba(212, 200, 228, 0.30), transparent 65%),
+        linear-gradient(180deg, #fff5ee 0%, #f5eef4 100%);
       border-top: 1px solid var(--border);
     }
     .rubric-layout {
@@ -1080,8 +1106,9 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse 46% 52% at 86% 16%, rgba(255, 198, 146, 0.26), transparent 64%),
-        radial-gradient(ellipse 44% 48% at 10% 88%, rgba(168, 213, 162, 0.16), transparent 64%);
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%23ffd8c2' stroke-opacity='0.06' stroke-width='0.9'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse 46% 52% at 86% 16%, rgba(255, 198, 146, 0.28), transparent 64%),
+        radial-gradient(ellipse 44% 48% at 10% 88%, rgba(242, 168, 190, 0.18), transparent 64%);
       pointer-events: none;
     }
     #reflection .sec-tag { color: #ffd4b8; }
@@ -1319,14 +1346,25 @@
          SUNSET BLOSSOM MEADOW HERO
     ════════════════════════════════════════════════════════════ -->
     <section id="hero" aria-labelledby="hero-title">
-      <!-- Drifting soft petals -->
+      <!-- Drifting notched Sakura petals -->
       <div class="petal-layer" aria-hidden="true">
-        <svg class="drift-petal p1" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#f3a6b4"/></svg>
-        <svg class="drift-petal p2" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#f8c19e"/></svg>
-        <svg class="drift-petal p3" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#b4d6ae"/></svg>
-        <svg class="drift-petal p4" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#f3a6b4"/></svg>
-        <svg class="drift-petal p5" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#ffd9a8"/></svg>
+        <svg class="drift-petal p1" viewBox="0 0 32 32" fill="none"><path d="M16 29 C7 22 4 12 9 5 C12 2 14.8 4 16 8 C17.2 4 20 2 23 5 C28 12 25 22 16 29Z" fill="#f4a8b8"/></svg>
+        <svg class="drift-petal p2" viewBox="0 0 32 32" fill="none"><path d="M16 29 C7 22 4 12 9 5 C12 2 14.8 4 16 8 C17.2 4 20 2 23 5 C28 12 25 22 16 29Z" fill="#fbc8d2"/></svg>
+        <svg class="drift-petal p3" viewBox="0 0 32 32" fill="none"><path d="M16 29 C7 22 4 12 9 5 C12 2 14.8 4 16 8 C17.2 4 20 2 23 5 C28 12 25 22 16 29Z" fill="#f7b9a4"/></svg>
+        <svg class="drift-petal p4" viewBox="0 0 32 32" fill="none"><path d="M16 29 C7 22 4 12 9 5 C12 2 14.8 4 16 8 C17.2 4 20 2 23 5 C28 12 25 22 16 29Z" fill="#f4a8b8"/></svg>
+        <svg class="drift-petal p5" viewBox="0 0 32 32" fill="none"><path d="M16 29 C7 22 4 12 9 5 C12 2 14.8 4 16 8 C17.2 4 20 2 23 5 C28 12 25 22 16 29Z" fill="#ffe0e8"/></svg>
       </div>
+
+      <!-- Arching Sakura Branch upper-left accent -->
+      <svg class="sakura-branch-bg" viewBox="0 0 380 220" fill="none" aria-hidden="true">
+        <path d="M-10 38 C75 44 150 64 238 118 C275 142 308 156 342 164" stroke="#6f464e" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M112 62 C136 42 166 28 202 22" stroke="#6f464e" stroke-width="2" stroke-linecap="round"/>
+        <path d="M188 92 C214 78 242 72 276 74" stroke="#6f464e" stroke-width="1.6" stroke-linecap="round"/>
+        <g transform="translate(88,52)"><circle r="11" fill="#fad0da"/><circle cx="10" cy="4" r="9.5" fill="#f6b4c4"/><circle cx="-10" cy="6" r="9" fill="#fde0e7"/><circle cy="12" r="9" fill="#f8c2cf"/><circle r="3.4" fill="#d97b6c"/></g>
+        <g transform="translate(178,30)"><circle r="9.5" fill="#f6b4c4"/><circle cx="9" cy="3" r="8" fill="#fde0e7"/><circle cx="-8" cy="5" r="8" fill="#fad0da"/><circle cy="10" r="8" fill="#f8c2cf"/><circle r="3" fill="#e6a65a"/></g>
+        <g transform="translate(242,84)"><circle r="9" fill="#fde0e7"/><circle cx="8" cy="3" r="8" fill="#f6b4c4"/><circle cx="-7" cy="4" r="7.5" fill="#fad0da"/><circle cy="9" r="7.5" fill="#f8c2cf"/><circle r="2.8" fill="#d97b6c"/></g>
+        <g transform="translate(306,152)"><circle r="7.5" fill="#f6b4c4"/><circle cx="6.5" cy="2" r="6.5" fill="#fde0e7"/><circle cx="-6" cy="3" r="6.5" fill="#fad0da"/><circle r="2.3" fill="#e6a65a"/></g>
+      </svg>
 
       <div class="wrap">
         <div class="hero-bento">
@@ -1403,55 +1441,87 @@
         </div>
       </div>
 
-      <!-- Rolling Sunlit Meadow & Wildflowers SVG Artwork -->
-      <svg class="meadow-backdrop" viewBox="0 0 1440 280" preserveAspectRatio="xMidYMax slice" fill="none" aria-hidden="true">
+      <!-- Japanese Golden-Hour Landscape: Hinomaru Sun, Mount Fuji, Kasumi Clouds & Torii -->
+      <svg class="meadow-backdrop" viewBox="0 0 1440 310" preserveAspectRatio="xMidYMax slice" fill="none" aria-hidden="true">
         <defs>
-          <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#c3dcb7" stop-opacity="0.72"/>
-            <stop offset="100%" stop-color="#a2ca97" stop-opacity="0.9"/>
-          </linearGradient>
-          <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#a8cf9d" stop-opacity="0.88"/>
-            <stop offset="100%" stop-color="#7eb179" stop-opacity="0.95"/>
-          </linearGradient>
-          <linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#84b67d"/>
-            <stop offset="100%" stop-color="#5a915e"/>
-          </linearGradient>
-          <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.95"/>
-            <stop offset="48%" stop-color="#ffd0a6" stop-opacity="0.45"/>
-            <stop offset="100%" stop-color="#ffd0a6" stop-opacity="0"/>
+          <radialGradient id="fujiSunGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff4d2" stop-opacity="0.95"/>
+            <stop offset="44%" stop-color="#ffb899" stop-opacity="0.52"/>
+            <stop offset="100%" stop-color="#ffb899" stop-opacity="0"/>
           </radialGradient>
+          <linearGradient id="sunDisc" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f28c6b" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#e56a6e" stop-opacity="0.48"/>
+          </linearGradient>
+          <linearGradient id="fujiBody" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#877394"/>
+            <stop offset="56%" stop-color="#a890ad"/>
+            <stop offset="100%" stop-color="#cbb7cb" stop-opacity="0.82"/>
+          </linearGradient>
+          <linearGradient id="fujiSnow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fff9f4"/>
+            <stop offset="100%" stop-color="#fce0e6"/>
+          </linearGradient>
+          <linearGradient id="ridgeBack" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#b9a9c2" stop-opacity="0.75"/>
+            <stop offset="100%" stop-color="#9e96b0" stop-opacity="0.92"/>
+          </linearGradient>
+          <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8ea99a" stop-opacity="0.88"/>
+            <stop offset="100%" stop-color="#6b8f82"/>
+          </linearGradient>
+          <linearGradient id="ridgeFront" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6d8f7e"/>
+            <stop offset="100%" stop-color="#4e7064"/>
+          </linearGradient>
         </defs>
-        <!-- Soft glowing sunset sun -->
-        <circle cx="1090" cy="118" r="110" fill="url(#sunGlow)"/>
-        <!-- Layered soft meadow hills -->
-        <path d="M0 175 C240 120 460 198 760 148 C1040 100 1240 155 1440 125 L1440 280 L0 280 Z" fill="url(#hill1)"/>
-        <path d="M0 205 C260 158 520 226 840 182 C1100 146 1280 196 1440 168 L1440 280 L0 280 Z" fill="url(#hill2)"/>
-        <path d="M0 232 C310 196 620 250 960 212 C1180 188 1340 218 1440 205 L1440 280 L0 280 Z" fill="url(#hill3)"/>
-        <!-- Delicate meadow wildflowers -->
-        <g stroke="#4a7d50" stroke-width="1.3" stroke-linecap="round">
-          <path d="M120 232 Q118 205 110 190"/><path d="M168 236 Q172 212 178 198"/>
-          <path d="M292 228 Q294 202 288 188"/><path d="M460 236 Q456 214 462 200"/>
-          <path d="M895 224 Q890 200 898 186"/><path d="M1180 218 Q1184 196 1176 182"/>
-          <path d="M1276 226 Q1272 202 1282 188"/><path d="M1352 222 Q1356 202 1350 188"/>
+
+        <!-- Soft sunset aura & sun disc behind Fuji -->
+        <circle cx="1055" cy="112" r="145" fill="url(#fujiSunGlow)"/>
+        <circle cx="1055" cy="112" r="64" fill="url(#sunDisc)"/>
+
+        <!-- Mount Fuji graceful silhouette -->
+        <path d="M475 268 C588 228 698 148 760 66 L826 66 C888 148 998 228 1110 268 Z" fill="url(#fujiBody)"/>
+        <!-- Fuji snow cap -->
+        <path d="M760 66 L826 66 C848 95 868 118 892 136 C870 128 852 142 832 132 C814 123 799 144 786 130 C772 118 756 140 738 128 C722 119 710 132 694 136 C718 118 738 95 760 66 Z" fill="url(#fujiSnow)"/>
+
+        <!-- Stylized Japanese Kasumi clouds -->
+        <g fill="#fff8f2" opacity="0.62">
+          <rect x="80" y="96" width="210" height="16" rx="8"/>
+          <rect x="135" y="108" width="130" height="10" rx="5"/>
+          <rect x="520" y="182" width="190" height="14" rx="7"/>
+          <rect x="895" y="160" width="235" height="16" rx="8"/>
+          <rect x="945" y="172" width="150" height="10" rx="5"/>
+          <rect x="1195" y="128" width="175" height="13" rx="6.5"/>
         </g>
-        <g>
-          <circle cx="110" cy="188" r="5" fill="#fff5e6"/><circle cx="110" cy="188" r="2.1" fill="#e9a957"/>
-          <circle cx="178" cy="196" r="5.5" fill="#ffd6e0"/><circle cx="178" cy="196" r="2.2" fill="#e59d5e"/>
-          <circle cx="288" cy="186" r="4.8" fill="#ffe2c8"/><circle cx="288" cy="186" r="2" fill="#d9756c"/>
-          <circle cx="462" cy="198" r="5" fill="#fff8eb"/><circle cx="462" cy="198" r="2" fill="#e9a957"/>
-          <circle cx="898" cy="184" r="5.5" fill="#ffd6e0"/><circle cx="898" cy="184" r="2.2" fill="#e9a957"/>
-          <circle cx="1176" cy="180" r="5.2" fill="#fff5e6"/><circle cx="1176" cy="180" r="2.1" fill="#d9756c"/>
-          <circle cx="1282" cy="186" r="5.8" fill="#ffd6e0"/><circle cx="1282" cy="186" r="2.3" fill="#e9a957"/>
-          <circle cx="1350" cy="186" r="4.6" fill="#ffe6b8"/><circle cx="1350" cy="186" r="2" fill="#d9756c"/>
+
+        <!-- Misty distant mountain ridges -->
+        <path d="M0 205 C195 162 390 218 620 185 C820 156 1080 215 1440 165 L1440 310 L0 310 Z" fill="url(#ridgeBack)"/>
+        <path d="M0 232 C260 194 520 248 820 210 C1060 180 1265 215 1440 196 L1440 310 L0 310 Z" fill="url(#ridgeMid)"/>
+
+        <!-- Graceful vermilion Torii gate silhouette on right ridge -->
+        <g transform="translate(1204, 152)" fill="#b84a52" opacity="0.88">
+          <!-- Upper curved kasagi beam -->
+          <path d="M-28 0 C-10 4 10 4 28 0 L26 6 C10 9 -10 9 -26 6 Z"/>
+          <!-- Lower nuki beam -->
+          <rect x="-22" y="14" width="44" height="4.5" rx="1"/>
+          <!-- Center tablet -->
+          <rect x="-3" y="6" width="6" height="9" rx="0.5"/>
+          <!-- Pillars -->
+          <rect x="-16" y="6" width="4.5" height="48"/>
+          <rect x="11.5" y="6" width="4.5" height="48"/>
         </g>
+
+        <!-- Foreground soft misty ridge -->
+        <path d="M0 258 C310 226 640 278 980 240 C1200 216 1345 246 1440 236 L1440 310 L0 310 Z" fill="url(#ridgeFront)"/>
+
+        <!-- Gentle pale kasumi mist hugging horizon -->
+        <rect x="0" y="216" width="1440" height="32" fill="#f7eef4" opacity="0.18"/>
       </svg>
 
-      <!-- Gentle wave seamlessly blending into Overview -->
+      <!-- Gentle wave seamlessly blending into Seigaiha Overview -->
       <svg class="hero-wave" viewBox="0 0 1440 64" preserveAspectRatio="none" fill="none" aria-hidden="true">
-        <path d="M0 34 C280 68 560 0 880 34 C1140 60 1320 20 1440 30 L1440 64 L0 64 Z" fill="#f3f8ef"/>
+        <path d="M0 34 C280 68 560 0 880 34 C1140 60 1320 20 1440 30 L1440 64 L0 64 Z" fill="#f3eef3"/>
       </svg>
     </section>
 
@@ -1553,7 +1623,7 @@
             <!-- TUẦN 1 -->
             <article class="doc-card w1 reveal" id="week-1" aria-labelledby="wk1-title">
               <div class="doc-banner">
-                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(0)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(72)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(144)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(216)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(288)"/><circle r="7" opacity="0.65"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 01 · Nền tảng dữ liệu</span>
                   <h3 class="doc-title" id="wk1-title">Quản lý Tệp &amp; Thư mục</h3>
@@ -1576,7 +1646,7 @@
             <!-- TUẦN 2 -->
             <article class="doc-card w2 reveal" id="week-2" aria-labelledby="wk2-title">
               <div class="doc-banner">
-                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(0)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(72)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(144)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(216)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(288)"/><circle r="7" opacity="0.65"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 02 · Khai thác học thuật</span>
                   <h3 class="doc-title" id="wk2-title">Tìm kiếm &amp; Đánh giá Thông tin</h3>
@@ -1599,7 +1669,7 @@
             <!-- TUẦN 3 -->
             <article class="doc-card w3 reveal" id="week-3" aria-labelledby="wk3-title">
               <div class="doc-banner">
-                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(0)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(72)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(144)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(216)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(288)"/><circle r="7" opacity="0.65"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 03 · Tương tác cùng AI</span>
                   <h3 class="doc-title" id="wk3-title">Viết Prompt Hiệu quả</h3>
@@ -1622,7 +1692,7 @@
             <!-- TUẦN 4 -->
             <article class="doc-card w4 reveal" id="week-4" aria-labelledby="wk4-title">
               <div class="doc-banner">
-                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(0)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(72)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(144)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(216)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(288)"/><circle r="7" opacity="0.65"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 04 · Làm việc nhóm số</span>
                   <h3 class="doc-title" id="wk4-title">Hợp tác Trực tuyến</h3>
@@ -1645,7 +1715,7 @@
             <!-- TUẦN 5 (1 khung xem duy nhất, chuyển mượt b5 & b5(a)) -->
             <article class="doc-card w5 reveal" id="week-5" aria-labelledby="wk5-title">
               <div class="doc-banner">
-                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(0)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(72)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(144)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(216)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(288)"/><circle r="7" opacity="0.65"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 05 · Thiết kế &amp; AI tạo sinh</span>
                   <h3 class="doc-title" id="wk5-title">Sáng tạo Nội dung với AI</h3>
@@ -1672,7 +1742,7 @@
             <!-- TUẦN 6 -->
             <article class="doc-card w6 reveal" id="week-6" aria-labelledby="wk6-title">
               <div class="doc-banner">
-                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(0)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(72)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(144)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(216)"/><path d="M0 -8 C-9 -18 -13 -32 -6 -40 C-2 -44 0 -38 0 -36 C0 -38 2 -44 6 -40 C13 -32 9 -18 0 -8Z" transform="rotate(288)"/><circle r="7" opacity="0.65"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 06 · Liêm chính học thuật</span>
                   <h3 class="doc-title" id="wk6-title">AI có Trách nhiệm &amp; Đạo đức</h3>
