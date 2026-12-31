@@ -8,61 +8,58 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
 
   <style>
     /* ════════════════════════════════════════════════════════════
-       01 · DESIGN TOKENS — Luminous Aurora Studio
-       Bright, crisp high-contrast surfaces with smooth color flows
+       01 · DESIGN TOKENS — Golden-Hour Blossom Meadow
+       Soft sunset sky, sunlit meadow sage, delicate flower accents
     ════════════════════════════════════════════════════════════ */
     :root {
-      /* Luminous surfaces */
-      --bg:            #f8faff;
-      --surface:       #ffffff;
-      --surface-soft:  #f2f5fc;
-      --surface-tint:  #eef2ff;
+      /* Warm sunlit surfaces */
+      --cream:          #fffaf5;
+      --paper:          #ffffff;
+      --blush-mist:     #fff1f0;
+      --peach-mist:     #fff4e8;
+      --meadow-mist:    #eff6ec;
 
-      /* High-contrast ink */
-      --ink:           #0f172a;
-      --ink-2:         #334155;
-      --ink-3:         #64748b;
-      --ink-4:         #94a3b8;
+      /* High-contrast warm ink */
+      --ink:            #2e1f27;
+      --ink-2:          #59414d;
+      --ink-3:          #846b77;
+      --ink-4:          #ad95a0;
 
-      /* Luminous vibrant accents */
-      --indigo:        #4338ca;
-      --indigo-bright: #6366f1;
-      --sky:           #0284c7;
-      --sky-bright:    #0ea5e9;
-      --cyan:          #06b6d4;
-      --coral:         #e11d48;
-      --coral-soft:    #fb7185;
-      --violet:        #7c3aed;
+      /* Sunset & meadow harmonious accents */
+      --sunset-rose:    #d45269;
+      --sunset-coral:   #e06d5a;
+      --sunset-amber:   #d98b43;
+      --sunset-plum:    #92527e;
+      --meadow:         #3d7a55;
+      --meadow-soft:    #6ea375;
 
       /* Smooth signature gradients */
-      --grad-brand:    linear-gradient(125deg, #1d4ed8 0%, #4f46e5 46%, #0ea5e9 100%);
-      --grad-warm:     linear-gradient(125deg, #e11d48 0%, #ec4899 50%, #f59e0b 100%);
-      --grad-dark:     linear-gradient(145deg, #0f172a 0%, #1e293b 48%, #312e81 100%);
-      --grad-soft:     linear-gradient(135deg, #eef2ff 0%, #e0f2fe 52%, #fff1f2 100%);
+      --grad-sunset:    linear-gradient(125deg, #e57a5c 0%, #d45269 52%, #a25b8e 100%);
+      --grad-meadow:    linear-gradient(125deg, #3d7a55 0%, #6ba372 56%, #9ec480 100%);
+      --grad-dusk:      linear-gradient(140deg, #3b2234 0%, #6c334a 48%, #a1565c 100%);
+      --grad-sky:       linear-gradient(180deg, #fff5e6 0%, #ffe6d5 34%, #fadce2 66%, #e7f2e3 100%);
 
-      /* Hairline borders */
-      --border:        rgba(15, 23, 42, 0.08);
-      --border-strong: rgba(67, 56, 202, 0.22);
+      /* Soft borders & warm shadows */
+      --border:         rgba(92, 54, 68, 0.09);
+      --border-strong:  rgba(212, 82, 105, 0.24);
+      --shadow-xs:      0 2px 8px rgba(110, 56, 68, 0.05);
+      --shadow-sm:      0 10px 28px -6px rgba(110, 56, 68, 0.09), 0 2px 8px rgba(110, 56, 68, 0.04);
+      --shadow-md:      0 22px 52px -14px rgba(120, 58, 72, 0.14), 0 4px 14px rgba(110, 56, 68, 0.05);
+      --shadow-lg:      0 32px 72px -18px rgba(110, 52, 68, 0.18);
 
-      /* Shadows (airy blue-slate tint, crisp elevation) */
-      --shadow-xs:     0 1px 3px rgba(15, 23, 42, 0.04);
-      --shadow-sm:     0 8px 24px -4px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(15, 23, 42, 0.03);
-      --shadow-md:     0 20px 48px -12px rgba(30, 58, 138, 0.12), 0 4px 12px rgba(15, 23, 42, 0.04);
-      --shadow-lg:     0 32px 72px -18px rgba(30, 58, 138, 0.18);
-
-      /* Typography & layout */
-      --font-sans:     'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-      --font-quote:    'Lora', Georgia, serif;
-      --container:     1320px;
-      --r-sm:          10px;
-      --r-md:          18px;
-      --r-lg:          26px;
-      --r-xl:          34px;
-      --ease:          cubic-bezier(0.22, 1, 0.36, 1);
+      /* Typography & geometry */
+      --font-serif:     'Lora', Georgia, serif;
+      --font-sans:      'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --container:      1320px;
+      --r-sm:           12px;
+      --r-md:           20px;
+      --r-lg:           28px;
+      --r-xl:           36px;
+      --ease:           cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     /* ════════════════════════════════════════════════════════════
@@ -77,31 +74,33 @@
     }
     body {
       font-family: var(--font-sans);
-      background: var(--bg);
+      background: var(--cream);
       color: var(--ink);
-      line-height: 1.68;
+      line-height: 1.72;
       overflow-x: hidden;
     }
     img, svg { display: block; max-width: 100%; }
     button, a { font-family: inherit; }
 
-    /* Smooth scrollbar */
+    /* Soft warm scrollbar */
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-track { background: #fff4ec; }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #94a3b8, #6366f1);
+      background: linear-gradient(180deg, #e59886, #d46a7d);
       border-radius: 99px;
-      border: 2px solid #f1f5f9;
+      border: 2px solid #fff4ec;
     }
 
     .wrap {
       max-width: var(--container);
       margin: 0 auto;
       padding: 0 28px;
+      position: relative;
+      z-index: 2;
     }
 
     /* ════════════════════════════════════════════════════════════
-       03 · FLOATING GLASS CAPSULE NAVIGATION
+       03 · FLOATING PETAL-GLASS NAVBAR
     ════════════════════════════════════════════════════════════ */
     .nav-shell {
       position: fixed;
@@ -122,25 +121,25 @@
       justify-content: space-between;
       gap: 16px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.78);
-      backdrop-filter: blur(20px) saturate(180%);
-      -webkit-backdrop-filter: blur(20px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.85);
-      box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.12), inset 0 0 0 1px rgba(15, 23, 42, 0.05);
+      background: rgba(255, 251, 247, 0.78);
+      backdrop-filter: blur(20px) saturate(165%);
+      -webkit-backdrop-filter: blur(20px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.88);
+      box-shadow: 0 12px 32px -10px rgba(120, 58, 72, 0.14), inset 0 0 0 1px rgba(120, 58, 72, 0.05);
       position: relative;
       overflow: hidden;
       transition: background 0.3s var(--ease), box-shadow 0.3s var(--ease);
     }
     .nav-bar.scrolled {
-      background: rgba(255, 255, 255, 0.92);
-      box-shadow: 0 16px 40px -10px rgba(30, 58, 138, 0.16), inset 0 0 0 1px rgba(15, 23, 42, 0.07);
+      background: rgba(255, 252, 249, 0.92);
+      box-shadow: 0 16px 40px -12px rgba(120, 58, 72, 0.18), inset 0 0 0 1px rgba(120, 58, 72, 0.07);
     }
     .nav-progress {
       position: absolute;
       bottom: 0; left: 0;
       height: 2.5px;
       width: 0;
-      background: var(--grad-brand);
+      background: linear-gradient(90deg, #e58958, #d45269, #6ba372);
       transition: width 0.08s linear;
     }
     .brand {
@@ -149,22 +148,21 @@
       gap: 10px;
       text-decoration: none;
       color: var(--ink);
-      font-weight: 700;
-      font-size: 0.94rem;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1.04rem;
       letter-spacing: -0.01em;
       white-space: nowrap;
     }
-    .brand-dot {
+    .brand-flower {
       width: 30px; height: 30px;
       border-radius: 50%;
-      background: var(--grad-brand);
-      color: #fff;
-      font-size: 0.82rem;
-      font-weight: 800;
+      background: linear-gradient(135deg, #ffe5d9, #ffd6e0);
+      border: 1px solid rgba(212, 82, 105, 0.2);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(67, 56, 202, 0.32);
+      flex-shrink: 0;
     }
     .nav-menu {
       display: flex;
@@ -175,17 +173,18 @@
     .nav-menu a {
       text-decoration: none;
       color: var(--ink-2);
-      font-size: 0.83rem;
-      font-weight: 600;
-      padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 8px 15px;
       border-radius: 99px;
       transition: color 0.22s, background 0.22s;
       white-space: nowrap;
     }
-    .nav-menu a:hover { color: var(--indigo); background: rgba(79, 70, 229, 0.07); }
+    .nav-menu a:hover { color: var(--sunset-rose); background: rgba(212, 82, 105, 0.07); }
     .nav-menu a.active {
-      color: var(--indigo);
-      background: var(--surface-tint);
+      color: var(--sunset-rose);
+      background: var(--blush-mist);
+      font-weight: 600;
     }
     .nav-cta {
       text-decoration: none;
@@ -194,18 +193,15 @@
       gap: 6px;
       padding: 9px 18px;
       border-radius: 99px;
-      background: var(--ink);
+      background: var(--grad-sunset);
       color: #fff;
-      font-size: 0.81rem;
+      font-size: 0.82rem;
       font-weight: 600;
       white-space: nowrap;
-      transition: transform 0.25s var(--ease), background 0.25s, box-shadow 0.25s;
+      box-shadow: 0 6px 18px -4px rgba(212, 82, 105, 0.38);
+      transition: transform 0.25s var(--ease), filter 0.25s;
     }
-    .nav-cta:hover {
-      background: var(--indigo);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 18px rgba(67, 56, 202, 0.28);
-    }
+    .nav-cta:hover { transform: translateY(-1px); filter: brightness(1.06); }
     .nav-toggle {
       display: none;
       width: 40px; height: 40px;
@@ -228,107 +224,117 @@
     .nav-toggle.open span:nth-child(2) { transform: translateY(-3.4px) rotate(-45deg); }
 
     /* ════════════════════════════════════════════════════════════
-       04 · LUMINOUS AURORA BENTO HERO (Completely New Layout!)
+       04 · GOLDEN-HOUR MEADOW HERO (Sunset Sky + Rolling Hills + Flowers)
     ════════════════════════════════════════════════════════════ */
     #hero {
       position: relative;
-      padding: 120px 0 80px;
+      padding: 128px 0 165px;
       overflow: hidden;
       background:
-        radial-gradient(ellipse 60% 52% at 14% 12%, rgba(14, 165, 233, 0.16), transparent 65%),
-        radial-gradient(ellipse 52% 48% at 88% 8%, rgba(244, 63, 94, 0.13), transparent 62%),
-        radial-gradient(ellipse 58% 55% at 62% 72%, rgba(99, 102, 241, 0.14), transparent 68%),
-        linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
+        radial-gradient(circle at 74% 34%, rgba(255, 224, 150, 0.65) 0%, rgba(255, 186, 150, 0.28) 26%, transparent 56%),
+        radial-gradient(ellipse 68% 54% at 14% 18%, rgba(255, 206, 214, 0.55), transparent 65%),
+        radial-gradient(ellipse 56% 42% at 50% 82%, rgba(164, 212, 162, 0.36), transparent 65%),
+        linear-gradient(180deg, #fff6ea 0%, #ffe6d6 34%, #f9dce4 64%, #e5f2e0 100%);
     }
-    /* Crisp subtle architectural dot matrix */
-    #hero::before {
-      content: '';
+
+    /* Illustrated Sunset Meadow Backdrop SVG */
+    .meadow-backdrop {
       position: absolute;
-      inset: 0;
-      background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
-      background-size: 28px 28px;
-      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.65) 0%, transparent 90%);
-      -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.65) 0%, transparent 90%);
+      left: 0; right: 0; bottom: 0;
+      width: 100%;
+      height: 280px;
+      z-index: 1;
       pointer-events: none;
     }
 
-    .hero-bento {
-      position: relative;
+    /* Delicate drifting petals */
+    .petal-layer {
+      position: absolute;
+      inset: 0;
       z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .drift-petal {
+      position: absolute;
+      opacity: 0.62;
+      animation: petalFloat 12s ease-in-out infinite alternate;
+    }
+    .drift-petal.p1 { top: 14%; left: 6%;  width: 24px; animation-duration: 13s; }
+    .drift-petal.p2 { top: 24%; right: 8%; width: 20px; animation-duration: 15s; animation-delay: -4s; }
+    .drift-petal.p3 { top: 56%; left: 4%;  width: 18px; animation-duration: 11s; animation-delay: -2s; }
+    .drift-petal.p4 { top: 44%; right: 3%; width: 22px; animation-duration: 14s; animation-delay: -6s; }
+    .drift-petal.p5 { top: 12%; left: 46%; width: 16px; animation-duration: 16s; animation-delay: -8s; opacity: 0.45; }
+    @keyframes petalFloat {
+      0%   { transform: translate(0, 0) rotate(-14deg); }
+      50%  { transform: translate(16px, -18px) rotate(12deg); }
+      100% { transform: translate(-10px, 14px) rotate(-22deg); }
+    }
+
+    .hero-bento {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 24px;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 26px;
       align-items: stretch;
     }
 
-    /* Main luminous hero statement card */
     .hero-main {
-      background: rgba(255, 255, 255, 0.82);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.95);
+      background: rgba(255, 253, 250, 0.80);
+      backdrop-filter: blur(22px) saturate(140%);
+      -webkit-backdrop-filter: blur(22px) saturate(140%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
       box-shadow: var(--shadow-md);
       border-radius: var(--r-xl);
-      padding: 52px 48px;
+      padding: 50px 48px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 36px;
+      gap: 32px;
       position: relative;
       overflow: hidden;
     }
-    .hero-main::after {
-      content: '';
+    /* Delicate blossom line-art corner watermark */
+    .hero-sprig {
       position: absolute;
-      top: -60px; right: -60px;
-      width: 240px; height: 240px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.14), transparent 70%);
+      top: -12px; right: -8px;
+      width: 165px;
+      opacity: 0.42;
       pointer-events: none;
     }
 
     .hero-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 7px 14px;
+      gap: 9px;
+      padding: 7px 15px;
       border-radius: 99px;
-      background: linear-gradient(135deg, #eef2ff 0%, #e0f2fe 100%);
-      border: 1px solid rgba(67, 56, 202, 0.16);
-      color: var(--indigo);
+      background: linear-gradient(125deg, rgba(255, 238, 224, 0.9), rgba(255, 230, 236, 0.9));
+      border: 1px solid rgba(212, 82, 105, 0.18);
+      color: #a83c52;
       font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
+      font-weight: 600;
+      letter-spacing: 0.03em;
       width: fit-content;
-      margin-bottom: 24px;
-    }
-    .hero-pill .live-dot {
-      width: 7px; height: 7px;
-      border-radius: 50%;
-      background: var(--coral);
-      box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.16);
+      margin-bottom: 22px;
     }
 
-    /* Uniform single font, single color, bold crisp name */
+    /* Uniform single font, single color, upright graceful serif */
     .hero-name {
-      font-size: clamp(2.6rem, 5vw, 4.3rem);
-      font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.035em;
+      font-family: var(--font-serif);
+      font-size: clamp(2.65rem, 5vw, 4.15rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
       color: var(--ink);
       margin-bottom: 16px;
     }
     .hero-role {
-      font-size: clamp(1rem, 1.4vw, 1.18rem);
-      font-weight: 500;
+      font-size: clamp(0.98rem, 1.35vw, 1.1rem);
       color: var(--ink-2);
-      max-width: 540px;
-      line-height: 1.65;
+      max-width: 530px;
+      line-height: 1.75;
     }
-    .hero-role strong {
-      color: var(--ink);
-      font-weight: 700;
-    }
+    .hero-role strong { color: var(--ink); font-weight: 600; }
 
     .hero-actions {
       display: flex;
@@ -336,65 +342,59 @@
       gap: 14px;
       flex-wrap: wrap;
     }
-    .btn-gradient {
+    .btn-sunset {
       display: inline-flex;
       align-items: center;
       gap: 10px;
       padding: 15px 28px;
       border-radius: 99px;
-      background: var(--grad-brand);
+      background: var(--grad-sunset);
       color: #fff;
       font-size: 0.9rem;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
-      box-shadow: 0 12px 28px -6px rgba(67, 56, 202, 0.42);
+      box-shadow: 0 12px 26px -6px rgba(212, 82, 105, 0.42);
       transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), filter 0.25s;
     }
-    .btn-gradient:hover {
+    .btn-sunset:hover {
       transform: translateY(-2px);
-      box-shadow: 0 18px 36px -8px rgba(67, 56, 202, 0.5);
-      filter: brightness(1.06);
+      box-shadow: 0 18px 34px -8px rgba(212, 82, 105, 0.48);
+      filter: brightness(1.05);
     }
-    .btn-soft {
+    .btn-meadow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       padding: 14px 24px;
       border-radius: 99px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--ink);
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(61, 122, 85, 0.26);
+      color: var(--meadow);
       font-size: 0.9rem;
       font-weight: 600;
       text-decoration: none;
       box-shadow: var(--shadow-xs);
-      transition: border-color 0.25s, color 0.25s, transform 0.25s var(--ease);
+      transition: all 0.25s var(--ease);
     }
-    .btn-soft:hover {
-      border-color: var(--indigo-bright);
-      color: var(--indigo);
+    .btn-meadow:hover {
+      background: var(--meadow-mist);
+      border-color: var(--meadow);
       transform: translateY(-2px);
     }
 
-    /* Quick stats strip inside bottom of hero-main */
     .hero-metrics {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      padding-top: 28px;
+      gap: 14px;
+      padding-top: 26px;
       border-top: 1px solid var(--border);
     }
-    .metric {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
     .metric-val {
-      font-size: 1.75rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.1;
-      background: var(--grad-brand);
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 600;
+      line-height: 1.05;
+      background: var(--grad-sunset);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -404,9 +404,10 @@
       font-size: 0.78rem;
       font-weight: 500;
       color: var(--ink-3);
+      margin-top: 4px;
     }
 
-    /* Right Bento column: Portrait + Midnight ID Card */
+    /* Right side: Soft arched portrait + warm dusk ID card */
     .hero-side {
       display: grid;
       grid-template-rows: 1fr auto;
@@ -414,47 +415,47 @@
     }
     .portrait-card {
       position: relative;
-      border-radius: var(--r-xl);
-      overflow: hidden;
-      background: var(--grad-soft);
-      border: 1px solid rgba(255, 255, 255, 0.95);
+      border-radius: 180px 180px var(--r-xl) var(--r-xl);
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.96);
       box-shadow: var(--shadow-md);
-      min-height: 330px;
       padding: 10px;
+      min-height: 335px;
     }
-    .portrait-crop {
+    .portrait-inner {
       position: relative;
       width: 100%; height: 100%;
-      border-radius: calc(var(--r-xl) - 8px);
+      border-radius: 170px 170px calc(var(--r-xl) - 8px) calc(var(--r-xl) - 8px);
       overflow: hidden;
-      background: linear-gradient(145deg, #dbeafe, #fce7f3);
+      background: linear-gradient(155deg, #ffe7d6, #f7d9e3);
     }
-    .portrait-crop img {
+    .portrait-inner img {
       width: 100%; height: 100%;
       object-fit: cover;
       object-position: center 22%;
-      transition: transform 0.8s var(--ease);
+      transition: transform 0.9s var(--ease);
     }
-    .portrait-card:hover .portrait-crop img { transform: scale(1.03); }
+    .portrait-card:hover .portrait-inner img { transform: scale(1.03); }
     .portrait-badge {
       position: absolute;
-      left: 22px; bottom: 22px;
-      padding: 8px 14px;
+      left: 50%; bottom: 18px;
+      transform: translateX(-50%);
+      padding: 7px 16px;
       border-radius: 99px;
-      background: rgba(15, 23, 42, 0.72);
+      background: rgba(46, 31, 39, 0.72);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       color: #fff;
       font-size: 0.74rem;
       font-weight: 600;
-      letter-spacing: 0.02em;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      white-space: nowrap;
+      border: 1px solid rgba(255, 255, 255, 0.22);
     }
 
-    /* High-contrast Midnight Student ID card */
+    /* Warm dusk plum student ID card */
     .id-card {
       border-radius: var(--r-lg);
-      background: var(--grad-dark);
+      background: var(--grad-dusk);
       color: #fff;
       padding: 24px 26px;
       box-shadow: var(--shadow-md);
@@ -464,51 +465,51 @@
     .id-card::before {
       content: '';
       position: absolute;
-      top: -40px; right: -40px;
-      width: 150px; height: 150px;
+      top: -45px; right: -35px;
+      width: 155px; height: 155px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.28), transparent 70%);
+      background: radial-gradient(circle, rgba(255, 198, 150, 0.34), transparent 70%);
       pointer-events: none;
     }
-    .id-row-top {
+    .id-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     .id-chip {
       font-size: 0.68rem;
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #93c5fd;
+      color: #ffd5be;
     }
-    .id-term {
-      font-size: 0.72rem;
-      color: rgba(255, 255, 255, 0.7);
-      font-weight: 500;
-    }
+    .id-term { font-size: 0.72rem; color: rgba(255, 255, 255, 0.74); }
     .id-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px 18px;
+      gap: 12px 18px;
     }
     .id-item small {
       display: block;
-      font-size: 0.67rem;
+      font-size: 0.66rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.55);
+      color: rgba(255, 255, 255, 0.58);
       margin-bottom: 2px;
     }
-    .id-item span {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #fff;
-      font-variant-numeric: tabular-nums;
-    }
+    .id-item span { font-size: 0.92rem; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
     .id-item.full { grid-column: 1 / -1; }
-    .id-item.full span { font-size: 0.84rem; font-weight: 500; color: rgba(255, 255, 255, 0.9); }
+    .id-item.full span { font-size: 0.84rem; font-weight: 500; color: rgba(255, 255, 255, 0.92); }
+
+    /* Soft seamless wave divider under hero */
+    .hero-wave {
+      position: absolute;
+      left: 0; right: 0; bottom: -1px;
+      width: 100%; height: 64px;
+      z-index: 3;
+      pointer-events: none;
+    }
 
     /* ════════════════════════════════════════════════════════════
        05 · SHARED SECTION HEADER
@@ -518,117 +519,115 @@
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 24px 48px;
-      margin-bottom: 40px;
+      gap: 20px 44px;
+      margin-bottom: 42px;
       flex-wrap: wrap;
     }
     .sec-tag {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
       font-size: 0.74rem;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--indigo);
+      color: var(--sunset-rose);
       margin-bottom: 10px;
     }
-    .sec-tag::before {
-      content: '';
-      width: 18px; height: 2.5px;
-      border-radius: 99px;
-      background: var(--grad-brand);
-    }
+    .sec-tag svg { flex-shrink: 0; }
     .sec-title {
-      font-size: clamp(1.9rem, 3.2vw, 2.65rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
+      font-family: var(--font-serif);
+      font-size: clamp(1.95rem, 3.3vw, 2.75rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
       color: var(--ink);
     }
     .sec-sub {
       max-width: 440px;
       font-size: 0.93rem;
       color: var(--ink-2);
-      line-height: 1.7;
+      line-height: 1.75;
     }
 
     /* ════════════════════════════════════════════════════════════
-       06 · OVERVIEW BENTO (About + Skills + Horizontal Journey)
+       06 · OVERVIEW BENTO — Soft Sunlit Meadow & Blush
     ════════════════════════════════════════════════════════════ */
     #overview {
-      background: linear-gradient(180deg, #f8faff 0%, #f1f5ff 50%, #ffffff 100%);
+      background:
+        radial-gradient(ellipse 46% 52% at 6% 30%, rgba(162, 208, 152, 0.2), transparent 65%),
+        radial-gradient(ellipse 48% 52% at 94% 70%, rgba(250, 204, 198, 0.26), transparent 65%),
+        linear-gradient(180deg, #f3f8ef 0%, #fffaf5 100%);
     }
     .bento-grid {
       display: grid;
       grid-template-columns: repeat(12, 1fr);
-      gap: 20px;
+      gap: 22px;
     }
     .bento-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.96);
       border-radius: var(--r-lg);
-      padding: 34px;
+      padding: 36px;
       box-shadow: var(--shadow-sm);
       transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
     }
-    .bento-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-    }
+    .bento-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
     .bento-about {
       grid-column: span 7;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 26px;
-      background: linear-gradient(160deg, #ffffff 0%, #f7f9ff 100%);
+      position: relative;
+      overflow: hidden;
     }
     .bento-about h3 {
-      font-size: 1.32rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
       color: var(--ink);
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .bento-about p {
-      font-size: 0.93rem;
+      font-size: 0.94rem;
       color: var(--ink-2);
-      line-height: 1.82;
+      line-height: 1.85;
       margin-bottom: 12px;
     }
     .bento-about p:last-child { margin-bottom: 0; }
     .goal-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 18px;
+      gap: 9px;
+      padding-top: 20px;
       border-top: 1px solid var(--border);
     }
     .goal-chip {
-      font-size: 0.78rem;
+      font-size: 0.79rem;
       font-weight: 600;
       color: var(--ink);
-      background: #fff;
-      border: 1px solid var(--border);
+      background: linear-gradient(135deg, #fff8f3, #f3f9f0);
+      border: 1px solid rgba(61, 122, 85, 0.14);
       border-radius: 99px;
       padding: 7px 14px;
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      box-shadow: var(--shadow-xs);
     }
     .goal-chip i {
       width: 6px; height: 6px;
       border-radius: 50%;
-      background: var(--grad-brand);
+      background: var(--grad-sunset);
       display: inline-block;
     }
 
-    /* Dark high-contrast skills panel */
+    /* Warm dusk skills panel with sunset-meadow meters */
     .bento-skills {
       grid-column: span 5;
-      background: var(--grad-dark);
+      background: var(--grad-dusk);
       color: #fff;
       border: none;
       position: relative;
@@ -637,58 +636,49 @@
     .bento-skills::after {
       content: '';
       position: absolute;
-      bottom: -60px; right: -40px;
+      bottom: -60px; right: -45px;
       width: 220px; height: 220px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(244, 63, 94, 0.22), transparent 70%);
+      background: radial-gradient(circle, rgba(255, 192, 138, 0.25), transparent 70%);
       pointer-events: none;
     }
     .bento-skills h3 {
-      font-size: 1.15rem;
-      font-weight: 700;
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 600;
       color: #fff;
       margin-bottom: 4px;
     }
     .bento-skills .sub {
       font-size: 0.8rem;
-      color: rgba(255, 255, 255, 0.62);
+      color: rgba(255, 255, 255, 0.68);
       margin-bottom: 22px;
     }
-    .meter-list {
-      display: flex;
-      flex-direction: column;
-      gap: 13px;
-      position: relative;
-      z-index: 1;
-    }
+    .meter-list { display: flex; flex-direction: column; gap: 13px; position: relative; z-index: 1; }
     .meter-top {
       display: flex;
       justify-content: space-between;
-      font-size: 0.8rem;
+      font-size: 0.81rem;
       font-weight: 500;
-      color: rgba(255, 255, 255, 0.9);
+      color: rgba(255, 255, 255, 0.92);
       margin-bottom: 5px;
     }
-    .meter-top b {
-      color: #7dd3fc;
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
+    .meter-top b { color: #ffd4b8; font-weight: 700; font-variant-numeric: tabular-nums; }
     .meter-track {
       height: 5px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.14);
       overflow: hidden;
     }
     .meter-fill {
       height: 100%;
       width: 0;
       border-radius: 99px;
-      background: linear-gradient(90deg, #38bdf8, #818cf8, #fb7185);
-      transition: width 1.2s var(--ease);
+      background: linear-gradient(90deg, #ffd19c, #ff8fa3, #a8d5a2);
+      transition: width 1.25s var(--ease);
     }
 
-    /* Full-width Horizontal 6-Step Interactive Journey Ribbon */
+    /* Horizontal 6-step floral meadow journey strip */
     .journey-ribbon {
       grid-column: span 12;
       display: grid;
@@ -698,7 +688,7 @@
     }
     .journey-step {
       text-decoration: none;
-      background: var(--surface);
+      background: rgba(255, 255, 255, 0.92);
       border: 1px solid var(--border);
       border-radius: var(--r-md);
       padding: 20px 18px;
@@ -714,7 +704,7 @@
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0;
-      height: 3.5px;
+      height: 4px;
       background: var(--step-grad);
     }
     .journey-step:hover {
@@ -723,34 +713,29 @@
       border-color: var(--border-strong);
     }
     .step-code {
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       background: var(--step-grad);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
-    .step-title {
-      font-size: 0.87rem;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.38;
-    }
-    .step-hint {
-      font-size: 0.74rem;
-      color: var(--ink-3);
-      margin-top: auto;
-    }
+    .step-title { font-size: 0.88rem; font-weight: 600; color: var(--ink); line-height: 1.4; }
+    .step-hint { font-size: 0.74rem; color: var(--ink-3); margin-top: auto; }
 
     /* ════════════════════════════════════════════════════════════
-       07 · 6-WEEK SHOWCASE — Sticky Side Rail + Pure PDF Stage
+       07 · 6-WEEK VERTICAL SHOWCASE (Sticky Side Rail + Pure PDFs)
     ════════════════════════════════════════════════════════════ */
     #showcase {
-      background: #ffffff;
-      border-top: 1px solid var(--border);
+      background:
+        radial-gradient(ellipse 42% 36% at 96% 18%, rgba(255, 214, 186, 0.24), transparent 65%),
+        radial-gradient(ellipse 44% 38% at 4% 58%, rgba(196, 224, 190, 0.22), transparent 65%),
+        radial-gradient(ellipse 42% 36% at 92% 86%, rgba(248, 206, 218, 0.24), transparent 65%),
+        linear-gradient(180deg, #fffaf5 0%, #fffdfd 50%, #fff8f2 100%);
       padding: 96px 0 112px;
+      border-top: 1px solid var(--border);
     }
     .showcase-layout {
       display: grid;
@@ -759,87 +744,86 @@
       align-items: start;
     }
 
-    /* Sticky vertical chapter navigator on desktop */
     .side-rail {
       position: sticky;
       top: 96px;
       display: flex;
       flex-direction: column;
       gap: 6px;
-      padding: 12px;
-      background: var(--surface-soft);
+      padding: 14px;
+      background: rgba(255, 252, 248, 0.86);
+      backdrop-filter: blur(14px);
       border: 1px solid var(--border);
       border-radius: var(--r-lg);
+      box-shadow: var(--shadow-xs);
     }
     .rail-head {
-      padding: 6px 12px 10px;
-      font-size: 0.68rem;
-      font-weight: 800;
+      padding: 4px 10px 10px;
+      font-size: 0.69rem;
+      font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--ink-3);
       border-bottom: 1px solid var(--border);
       margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
     }
     .rail-link {
       text-decoration: none;
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 12px;
-      border-radius: 12px;
+      padding: 10px 11px;
+      border-radius: 14px;
       color: var(--ink-2);
-      font-size: 0.82rem;
-      font-weight: 600;
+      font-size: 0.83rem;
+      font-weight: 500;
       transition: all 0.25s var(--ease);
     }
     .rail-num {
-      width: 24px; height: 24px;
-      border-radius: 8px;
+      width: 25px; height: 25px;
+      border-radius: 50%;
       background: #fff;
       border: 1px solid var(--border);
       color: var(--ink-3);
-      font-size: 0.72rem;
-      font-weight: 800;
+      font-family: var(--font-serif);
+      font-size: 0.74rem;
+      font-weight: 600;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
       transition: all 0.25s var(--ease);
     }
-    .rail-link:hover { background: rgba(255, 255, 255, 0.85); color: var(--ink); }
+    .rail-link:hover { background: rgba(255, 255, 255, 0.9); color: var(--ink); }
     .rail-link.active {
       background: #fff;
       color: var(--ink);
-      box-shadow: var(--shadow-sm);
+      font-weight: 600;
+      box-shadow: var(--shadow-xs);
     }
     .rail-link.active .rail-num {
-      background: var(--item-grad, var(--grad-brand));
+      background: var(--item-grad);
       color: #fff;
       border-color: transparent;
     }
 
-    /* Expanded vertical PDF cards */
-    .docs-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 56px;
-    }
+    .docs-stack { display: flex; flex-direction: column; gap: 58px; }
     .doc-card {
-      background: var(--surface);
+      background: rgba(255, 255, 255, 0.96);
       border: 1px solid var(--border);
       border-radius: var(--r-xl);
       overflow: hidden;
       box-shadow: var(--shadow-sm);
       scroll-margin-top: 96px;
-      transition: box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
+      transition: box-shadow 0.4s var(--ease), border-color 0.4s var(--ease);
     }
-    .doc-card:hover {
-      box-shadow: var(--shadow-md);
-      border-color: rgba(67, 56, 202, 0.16);
-    }
+    .doc-card:hover { box-shadow: var(--shadow-md); border-color: var(--border-strong); }
+
     .doc-banner {
-      padding: 28px 34px;
+      padding: 30px 34px;
       background: var(--card-grad);
       color: #fff;
       display: flex;
@@ -854,29 +838,38 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at 86% 12%, rgba(255, 255, 255, 0.26) 0%, transparent 50%);
+      background: radial-gradient(circle at 86% 18%, rgba(255, 245, 224, 0.30) 0%, transparent 52%);
+      pointer-events: none;
+    }
+    /* Soft botanical watermark flower in banner corner */
+    .banner-bloom {
+      position: absolute;
+      right: 120px; bottom: -26px;
+      width: 112px; height: 112px;
+      opacity: 0.16;
       pointer-events: none;
     }
     .doc-banner-left { position: relative; z-index: 1; }
     .doc-kicker {
       display: inline-block;
       font-size: 0.7rem;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #fff;
       background: rgba(255, 255, 255, 0.2);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 4px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 4px 13px;
       border-radius: 99px;
       margin-bottom: 10px;
       backdrop-filter: blur(8px);
     }
     .doc-title {
-      font-size: clamp(1.35rem, 2.2vw, 1.72rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.22;
+      font-family: var(--font-serif);
+      font-size: clamp(1.38rem, 2.2vw, 1.78rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
       color: #fff;
     }
     .doc-open-btn {
@@ -888,27 +881,22 @@
       gap: 6px;
       padding: 9px 16px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.38);
       color: #fff;
-      font-size: 0.78rem;
-      font-weight: 700;
+      font-size: 0.79rem;
+      font-weight: 600;
       backdrop-filter: blur(8px);
       transition: background 0.25s, transform 0.25s var(--ease);
       white-space: nowrap;
     }
-    .doc-open-btn:hover {
-      background: rgba(255, 255, 255, 0.3);
-      transform: translateY(-1px);
-    }
+    .doc-open-btn:hover { background: rgba(255, 255, 255, 0.34); transform: translateY(-1px); }
 
-    .doc-body {
-      padding: 24px 30px 30px;
-    }
+    .doc-body { padding: 26px 30px 30px; }
     .doc-desc {
-      font-size: 0.92rem;
+      font-size: 0.93rem;
       color: var(--ink-2);
-      line-height: 1.78;
+      line-height: 1.82;
       max-width: 78ch;
       margin-bottom: 18px;
     }
@@ -920,35 +908,31 @@
       gap: 14px;
       margin-bottom: 20px;
     }
-    .doc-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
+    .doc-tags { display: flex; flex-wrap: wrap; gap: 7px; }
     .doc-tag {
       font-size: 0.73rem;
       font-weight: 600;
       color: var(--ink-2);
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      padding: 5px 12px;
+      background: #fff7f2;
+      border: 1px solid rgba(110, 56, 68, 0.1);
+      padding: 5px 13px;
       border-radius: 99px;
     }
 
-    /* Smooth single-viewer switcher for Week 5 */
+    /* Soft pill switcher for Week 5 (single viewer) */
     .doc-switch {
       display: inline-flex;
       padding: 4px;
       border-radius: 99px;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
+      background: var(--blush-mist);
+      border: 1px solid rgba(212, 82, 105, 0.16);
       gap: 2px;
     }
     .doc-tab {
       border: none;
       background: transparent;
       color: var(--ink-2);
-      font-size: 0.78rem;
+      font-size: 0.79rem;
       font-weight: 600;
       padding: 7px 18px;
       border-radius: 99px;
@@ -956,20 +940,19 @@
       transition: all 0.28s var(--ease);
       white-space: nowrap;
     }
-    .doc-tab:hover { color: var(--ink); }
+    .doc-tab:hover { color: var(--sunset-rose); }
     .doc-tab.active {
-      background: linear-gradient(125deg, #e11d48, #9333ea);
+      background: var(--grad-sunset);
       color: #fff;
-      box-shadow: 0 5px 16px rgba(225, 29, 72, 0.28);
+      box-shadow: 0 5px 14px rgba(212, 82, 105, 0.3);
     }
 
-    /* Ultra-clean PDF frame — browser toolbar & filename hidden via #toolbar=0&navpanes=0 */
+    /* Frameless PDF stage (#toolbar=0&navpanes=0 hides built-in filename bar) */
     .pdf-stage {
       border-radius: var(--r-md);
       overflow: hidden;
       border: 1px solid var(--border);
-      background: #f8fafc;
-      box-shadow: inset 0 1px 4px rgba(15, 23, 42, 0.04);
+      background: #fffcf9;
     }
     .pdf-stage iframe {
       width: 100%;
@@ -977,24 +960,27 @@
       min-height: 780px;
       border: none;
       display: block;
-      background: #f8fafc;
-      transition: opacity 0.26s var(--ease);
+      background: #fffcf9;
+      transition: opacity 0.28s var(--ease);
     }
     .pdf-stage iframe.switching { opacity: 0.18; }
 
-    /* Distinct bright luminous gradients per week */
-    .w1 { --card-grad: linear-gradient(125deg, #1d4ed8 0%, #0ea5e9 100%); --item-grad: linear-gradient(125deg, #1d4ed8, #0ea5e9); --step-grad: linear-gradient(90deg, #1d4ed8, #0ea5e9); }
-    .w2 { --card-grad: linear-gradient(125deg, #0f766e 0%, #06b6d4 100%); --item-grad: linear-gradient(125deg, #0f766e, #06b6d4); --step-grad: linear-gradient(90deg, #0f766e, #06b6d4); }
-    .w3 { --card-grad: linear-gradient(125deg, #4338ca 0%, #7c3aed 100%); --item-grad: linear-gradient(125deg, #4338ca, #7c3aed); --step-grad: linear-gradient(90deg, #4338ca, #7c3aed); }
-    .w4 { --card-grad: linear-gradient(125deg, #d97706 0%, #f43f5e 100%); --item-grad: linear-gradient(125deg, #d97706, #f43f5e); --step-grad: linear-gradient(90deg, #d97706, #f43f5e); }
-    .w5 { --card-grad: linear-gradient(125deg, #e11d48 0%, #a855f7 100%); --item-grad: linear-gradient(125deg, #e11d48, #a855f7); --step-grad: linear-gradient(90deg, #e11d48, #a855f7); }
-    .w6 { --card-grad: linear-gradient(125deg, #0f172a 0%, #3730a3 100%); --item-grad: linear-gradient(125deg, #0f172a, #3730a3); --step-grad: linear-gradient(90deg, #0f172a, #3730a3); }
+    /* Harmonious sunset-to-meadow smooth chapter palettes */
+    .w1 { --card-grad: linear-gradient(125deg, #3c7b56 0%, #6ba570 100%); --item-grad: linear-gradient(125deg, #3c7b56, #6ba570); --step-grad: linear-gradient(90deg, #3c7b56, #7cb479); }
+    .w2 { --card-grad: linear-gradient(125deg, #d98245 0%, #e8ab61 100%); --item-grad: linear-gradient(125deg, #d98245, #e8ab61); --step-grad: linear-gradient(90deg, #d98245, #e8ab61); }
+    .w3 { --card-grad: linear-gradient(125deg, #df685c 0%, #ed967a 100%); --item-grad: linear-gradient(125deg, #df685c, #ed967a); --step-grad: linear-gradient(90deg, #df685c, #ed967a); }
+    .w4 { --card-grad: linear-gradient(125deg, #4b8a7d 0%, #86b89e 100%); --item-grad: linear-gradient(125deg, #4b8a7d, #86b89e); --step-grad: linear-gradient(90deg, #4b8a7d, #86b89e); }
+    .w5 { --card-grad: linear-gradient(125deg, #cc4e6e 0%, #e58399 100%); --item-grad: linear-gradient(125deg, #cc4e6e, #e58399); --step-grad: linear-gradient(90deg, #cc4e6e, #e58399); }
+    .w6 { --card-grad: linear-gradient(125deg, #7f4c76 0%, #b47491 100%); --item-grad: linear-gradient(125deg, #7f4c76, #b47491); --step-grad: linear-gradient(90deg, #7f4c76, #b47491); }
 
     /* ════════════════════════════════════════════════════════════
-       08 · RUBRIC SCORECARD (Summary Card + Sleek 8-Row List)
+       08 · RUBRIC SCORECARD — Soft Botanical Summary + Crisp List
     ════════════════════════════════════════════════════════════ */
     #rubric {
-      background: linear-gradient(180deg, #f8faff 0%, #eef2ff 100%);
+      background:
+        radial-gradient(ellipse 52% 48% at 15% 20%, rgba(255, 224, 198, 0.35), transparent 65%),
+        radial-gradient(ellipse 46% 52% at 88% 82%, rgba(204, 228, 196, 0.32), transparent 65%),
+        linear-gradient(180deg, #fff5ee 0%, #f1f7ed 100%);
       border-top: 1px solid var(--border);
     }
     .rubric-layout {
@@ -1004,10 +990,10 @@
       align-items: start;
     }
     .rubric-summary {
-      background: var(--grad-dark);
+      background: var(--grad-dusk);
       color: #fff;
       border-radius: var(--r-xl);
-      padding: 36px 32px;
+      padding: 38px 32px;
       box-shadow: var(--shadow-md);
       position: relative;
       overflow: hidden;
@@ -1015,46 +1001,38 @@
     .rubric-summary::before {
       content: '';
       position: absolute;
-      top: -40px; left: -40px;
+      top: -40px; left: -30px;
       width: 190px; height: 190px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(14, 165, 233, 0.3), transparent 70%);
+      background: radial-gradient(circle, rgba(255, 200, 148, 0.34), transparent 70%);
       pointer-events: none;
     }
     .rubric-big {
-      font-size: 4rem;
-      font-weight: 800;
+      font-family: var(--font-serif);
+      font-size: 4.2rem;
+      font-weight: 600;
       line-height: 1;
-      letter-spacing: -0.04em;
-      background: linear-gradient(120deg, #fff 0%, #7dd3fc 60%, #fda4af 100%);
+      background: linear-gradient(125deg, #fff 0%, #ffd5be 55%, #b8e0b4 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
       margin: 14px 0 6px;
     }
-    .rubric-big-sub {
-      font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.72);
-      margin-bottom: 28px;
-    }
+    .rubric-big-sub { font-size: 0.9rem; color: rgba(255, 255, 255, 0.76); margin-bottom: 26px; }
     .rubric-break {
       display: flex;
       flex-direction: column;
       gap: 12px;
       padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 0.84rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.85rem;
     }
-    .rubric-break div {
-      display: flex;
-      justify-content: space-between;
-      color: rgba(255, 255, 255, 0.84);
-    }
-    .rubric-break strong { color: #fff; font-weight: 700; }
+    .rubric-break div { display: flex; justify-content: space-between; color: rgba(255, 255, 255, 0.86); }
+    .rubric-break strong { color: #fff; font-weight: 600; }
 
     .rubric-list {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.95);
       border-radius: var(--r-xl);
       overflow: hidden;
       box-shadow: var(--shadow-sm);
@@ -1069,80 +1047,60 @@
       transition: background 0.25s;
     }
     .r-row:last-child { border-bottom: none; }
-    .r-row:hover { background: #f8faff; }
-    .r-idx {
-      font-size: 0.88rem;
-      font-weight: 800;
-      color: var(--indigo);
-      font-variant-numeric: tabular-nums;
-    }
-    .r-title {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 2px;
-    }
-    .r-desc {
-      font-size: 0.82rem;
-      color: var(--ink-3);
-      line-height: 1.55;
-    }
+    .r-row:hover { background: #fff9f5; }
+    .r-idx { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 600; color: var(--sunset-rose); }
+    .r-title { font-size: 0.95rem; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+    .r-desc { font-size: 0.83rem; color: var(--ink-3); line-height: 1.55; }
     .r-pts {
       font-size: 0.78rem;
-      font-weight: 700;
+      font-weight: 600;
       padding: 6px 14px;
       border-radius: 99px;
-      background: var(--surface-tint);
-      color: var(--indigo);
+      background: var(--meadow-mist);
+      color: var(--meadow);
       white-space: nowrap;
     }
     .r-row.top .r-pts {
-      background: linear-gradient(125deg, #ffe4e6, #fce7f3);
-      color: #be123c;
+      background: linear-gradient(125deg, #ffe7e1, #fbe1ea);
+      color: #a83c52;
     }
 
     /* ════════════════════════════════════════════════════════════
-       09 · REFLECTION — Luminous Midnight Aurora Band
+       09 · REFLECTION — Warm Sunset-Dusk Chapter
     ════════════════════════════════════════════════════════════ */
     #reflection {
       position: relative;
       overflow: hidden;
-      background: var(--grad-dark);
+      background: var(--grad-dusk);
       color: #fff;
-      padding: 104px 0;
+      padding: 108px 0;
     }
     #reflection::before {
       content: '';
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse 46% 52% at 88% 12%, rgba(14, 165, 233, 0.22), transparent 64%),
-        radial-gradient(ellipse 44% 50% at 10% 88%, rgba(244, 63, 94, 0.2), transparent 66%);
+        radial-gradient(ellipse 46% 52% at 86% 16%, rgba(255, 198, 146, 0.26), transparent 64%),
+        radial-gradient(ellipse 44% 48% at 10% 88%, rgba(168, 213, 162, 0.16), transparent 64%);
       pointer-events: none;
     }
-    #reflection .wrap { position: relative; z-index: 1; }
-    #reflection .sec-tag { color: #7dd3fc; }
-    #reflection .sec-tag::before { background: linear-gradient(90deg, #38bdf8, #fb7185); }
+    #reflection .sec-tag { color: #ffd4b8; }
     #reflection .sec-title { color: #fff; }
-    #reflection .sec-sub { color: rgba(255, 255, 255, 0.72); }
+    #reflection .sec-sub { color: rgba(255, 255, 255, 0.78); }
 
-    .ref-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
+    .ref-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .ref-card {
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.08);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--r-lg);
-      padding: 28px 26px;
-      transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease);
+      padding: 30px 26px;
+      transition: background 0.3s, border-color 0.3s, transform 0.35s var(--ease);
     }
     .ref-card:hover {
-      background: rgba(255, 255, 255, 0.1);
-      border-color: rgba(125, 211, 252, 0.4);
+      background: rgba(255, 255, 255, 0.13);
+      border-color: rgba(255, 212, 184, 0.44);
       transform: translateY(-4px);
     }
     .ref-kicker {
@@ -1150,51 +1108,42 @@
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #7dd3fc;
+      color: #ffd4b8;
       margin-bottom: 10px;
       display: block;
     }
-    .ref-card h4 {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 10px;
-    }
-    .ref-card p {
-      font-size: 0.87rem;
-      color: rgba(255, 255, 255, 0.78);
-      line-height: 1.78;
-    }
+    .ref-card h4 { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; color: #fff; margin-bottom: 10px; }
+    .ref-card p { font-size: 0.88rem; color: rgba(255, 255, 255, 0.82); line-height: 1.82; }
 
     .quote-block {
       max-width: 780px;
-      margin: 68px auto 0;
+      margin: 70px auto 0;
       padding-top: 40px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
       text-align: center;
     }
     .quote-block blockquote {
-      font-family: var(--font-quote);
+      font-family: var(--font-serif);
       font-style: italic;
-      font-size: clamp(1.32rem, 2.3vw, 1.7rem);
-      line-height: 1.58;
-      color: #f8fafc;
+      font-size: clamp(1.32rem, 2.3vw, 1.72rem);
+      line-height: 1.62;
+      color: #fffaf5;
       margin-bottom: 12px;
     }
     .quote-block cite {
       font-style: normal;
       font-size: 0.76rem;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: #fda4af;
+      color: #ffd4b8;
     }
 
     /* ════════════════════════════════════════════════════════════
-       10 · CLEAN WHITE FOOTER
+       10 · CLEAN WARM FOOTER
     ════════════════════════════════════════════════════════════ */
     footer {
-      background: #fff;
+      background: #fffaf5;
       border-top: 1px solid var(--border);
       padding: 46px 0 36px;
     }
@@ -1204,54 +1153,34 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 20px 36px;
-      padding-bottom: 26px;
+      padding-bottom: 24px;
       border-bottom: 1px solid var(--border);
     }
-    .foot-name {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 4px;
-    }
-    .foot-info {
-      font-size: 0.83rem;
-      color: var(--ink-3);
-      line-height: 1.65;
-    }
-    .foot-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      list-style: none;
-    }
-    .foot-links a {
-      text-decoration: none;
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--ink-2);
-      transition: color 0.2s;
-    }
-    .foot-links a:hover { color: var(--indigo); }
+    .foot-name { font-family: var(--font-serif); font-size: 1.24rem; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+    .foot-info { font-size: 0.84rem; color: var(--ink-3); line-height: 1.7; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; list-style: none; }
+    .foot-links a { text-decoration: none; font-size: 0.84rem; font-weight: 500; color: var(--ink-2); transition: color 0.2s; }
+    .foot-links a:hover { color: var(--sunset-rose); }
     .foot-bottom {
       padding-top: 20px;
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 8px;
-      font-size: 0.76rem;
+      font-size: 0.77rem;
       color: var(--ink-4);
     }
 
-    /* Back to top */
+    /* Soft floating back-to-top */
     #back-top {
       position: fixed;
       right: 24px; bottom: 24px;
       width: 46px; height: 46px;
       border-radius: 50%;
       border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 252, 249, 0.94);
       backdrop-filter: blur(12px);
-      color: var(--ink);
+      color: var(--sunset-rose);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -1264,13 +1193,12 @@
       z-index: 800;
     }
     #back-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
-    #back-top:hover { background: var(--grad-brand); color: #fff; border-color: transparent; }
+    #back-top:hover { background: var(--grad-sunset); color: #fff; border-color: transparent; }
 
-    /* Calm reveal animations */
     .reveal {
       opacity: 0;
       transform: translateY(20px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+      transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
     }
     .reveal.visible { opacity: 1; transform: translateY(0); }
     .d1 { transition-delay: 0.06s; }
@@ -1296,19 +1224,21 @@
     @media (max-width: 960px) {
       .hero-bento { grid-template-columns: 1fr; }
       .hero-side { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
-      .portrait-card { min-height: 280px; }
+      .portrait-card { min-height: 300px; }
       .bento-about, .bento-skills { grid-column: span 12; }
       .ref-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 760px) {
       .wrap { padding: 0 18px; }
-      #hero { padding: 98px 0 56px; }
-      .hero-main { padding: 32px 26px; }
+      #hero { padding: 100px 0 132px; }
+      .meadow-backdrop { height: 190px; }
+      .hero-main { padding: 34px 26px; }
       .hero-side { grid-template-columns: 1fr; }
-      .band { padding: 68px 0; }
+      .band { padding: 70px 0; }
       .journey-ribbon { grid-template-columns: repeat(2, 1fr); }
       .doc-banner { padding: 22px 20px; }
-      .doc-body { padding: 18px 16px 20px; }
+      .banner-bloom { display: none; }
+      .doc-body { padding: 20px 16px 22px; }
       .pdf-stage iframe { height: 70vh; min-height: 520px; }
       .r-row { grid-template-columns: 36px 1fr; gap: 10px 12px; padding: 18px 20px; }
       .r-pts { grid-column: 2; justify-self: start; }
@@ -1318,7 +1248,7 @@
       .nav-menu {
         position: fixed;
         top: 86px; left: 20px; right: 20px;
-        background: rgba(255, 255, 255, 0.98);
+        background: rgba(255, 252, 249, 0.98);
         backdrop-filter: blur(20px);
         border: 1px solid var(--border);
         border-radius: var(--r-md);
@@ -1336,12 +1266,12 @@
     }
     @media (max-width: 480px) {
       .hero-metrics { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-      .metric-val { font-size: 1.4rem; }
+      .metric-val { font-size: 1.5rem; }
       .journey-ribbon { grid-template-columns: 1fr; }
       .id-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { transition-duration: 0.01ms !important; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
       html { scroll-behavior: auto; }
     }
   </style>
@@ -1349,12 +1279,23 @@
 <body>
 
   <!-- ════════════════════════════════════════════════════════════
-       FLOATING CAPSULE NAV
+       FLOATING PETAL-GLASS NAVBAR
   ════════════════════════════════════════════════════════════ -->
   <div class="nav-shell">
     <header class="nav-bar" id="navbar">
       <a class="brand" href="#hero">
-        <span class="brand-dot" aria-hidden="true">L</span>
+        <span class="brand-flower" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <g transform="translate(12,12)">
+              <ellipse cx="0" cy="-5.2" rx="2.5" ry="4.4" fill="#d45269" opacity="0.88" transform="rotate(0)"/>
+              <ellipse cx="0" cy="-5.2" rx="2.5" ry="4.4" fill="#e0746b" opacity="0.82" transform="rotate(72)"/>
+              <ellipse cx="0" cy="-5.2" rx="2.5" ry="4.4" fill="#d45269" opacity="0.88" transform="rotate(144)"/>
+              <ellipse cx="0" cy="-5.2" rx="2.5" ry="4.4" fill="#e0746b" opacity="0.82" transform="rotate(216)"/>
+              <ellipse cx="0" cy="-5.2" rx="2.5" ry="4.4" fill="#d45269" opacity="0.88" transform="rotate(288)"/>
+              <circle r="2.2" fill="#f2c47d"/>
+            </g>
+          </svg>
+        </span>
         <span>Nguyễn Thị Linh</span>
       </a>
       <nav aria-label="Điều hướng chính">
@@ -1362,7 +1303,7 @@
           <li><a href="#overview">Tổng quan</a></li>
           <li><a href="#showcase">6 Bài tập</a></li>
           <li><a href="#rubric">Đánh giá</a></li>
-          <li><a href="#reflection">Tự phản tư</a></li>
+          <li><a href="#reflection">Tổng kết</a></li>
         </ul>
       </nav>
       <a class="nav-cta" href="#showcase">Xem bài tập</a>
@@ -1375,109 +1316,170 @@
 
   <main>
     <!-- ════════════════════════════════════════════════════════════
-         BENTO HERO
+         SUNSET BLOSSOM MEADOW HERO
     ════════════════════════════════════════════════════════════ -->
     <section id="hero" aria-labelledby="hero-title">
+      <!-- Drifting soft petals -->
+      <div class="petal-layer" aria-hidden="true">
+        <svg class="drift-petal p1" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#f3a6b4"/></svg>
+        <svg class="drift-petal p2" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#f8c19e"/></svg>
+        <svg class="drift-petal p3" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#b4d6ae"/></svg>
+        <svg class="drift-petal p4" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#f3a6b4"/></svg>
+        <svg class="drift-petal p5" viewBox="0 0 32 32" fill="none"><path d="M16 2 C25 8 28 20 16 30 C4 20 7 8 16 2Z" fill="#ffd9a8"/></svg>
+      </div>
+
       <div class="wrap">
         <div class="hero-bento">
-          <!-- Main Luminous Statement -->
+          <!-- Main Statement Card -->
           <div class="hero-main reveal">
+            <!-- Delicate corner blossom sprig SVG -->
+            <svg class="hero-sprig" viewBox="0 0 180 140" fill="none" aria-hidden="true">
+              <path d="M175 10 C130 22 86 58 28 118" stroke="#9e6d78" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M118 42 C106 30 98 20 96 10" stroke="#9e6d78" stroke-width="1.1" stroke-linecap="round"/>
+              <g transform="translate(96,18)"><circle r="6" fill="#f8c2ce"/><circle cx="7" cy="2" r="5" fill="#fbd2dc"/><circle cx="-6" cy="4" r="5" fill="#f9c8d3"/><circle cy="7" r="4.8" fill="#fde2e8"/><circle r="2.2" fill="#f3be6b"/></g>
+              <g transform="translate(132,30)"><circle r="5" fill="#f8c2ce"/><circle cx="6" cy="2" r="4.5" fill="#fbd2dc"/><circle cx="-5" cy="4" r="4.5" fill="#f9c8d3"/><circle r="2" fill="#f3be6b"/></g>
+              <g transform="translate(64,82)"><circle r="6.5" fill="#fbd2dc"/><circle cx="7" cy="-2" r="5" fill="#f8c2ce"/><circle cx="-6" cy="4" r="5" fill="#fde2e8"/><circle cy="7" r="5" fill="#f9c8d3"/><circle r="2.4" fill="#f3be6b"/></g>
+              <ellipse cx="78" cy="60" rx="9" ry="4" fill="#a8cfa0" transform="rotate(-38 78 60)"/>
+              <ellipse cx="144" cy="44" rx="10" ry="4" fill="#b7d8ae" transform="rotate(-22 144 44)"/>
+            </svg>
+
             <div>
               <div class="hero-pill">
-                <span class="live-dot" aria-hidden="true"></span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
                 Hồ sơ học tập điện tử · 2026 – 2027
               </div>
               <h1 class="hero-name" id="hero-title">Nguyễn Thị Linh</h1>
               <p class="hero-role">
-                Sinh viên lớp <strong>K70B</strong>, ngành <strong>Nhật Bản học</strong> — Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQGHN. Lưu giữ trọn vẹn hành trình 6 tuần thực hành môn Nhập môn Công nghệ số và Trí tuệ Nhân tạo.
+                Sinh viên lớp <strong>K70B</strong>, ngành <strong>Nhật Bản học</strong> — Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQGHN. Lưu giữ dịu dàng trọn vẹn hành trình 6 tuần thực hành môn Nhập môn Công nghệ số và Trí tuệ Nhân tạo.
               </p>
             </div>
 
             <div class="hero-actions">
-              <a class="btn-gradient" href="#showcase">
+              <a class="btn-sunset" href="#showcase">
                 Khám phá 6 bài tập
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </a>
-              <a class="btn-soft" href="#reflection">Đọc phần tổng kết</a>
+              <a class="btn-meadow" href="#reflection">Đọc phần tổng kết</a>
             </div>
 
             <div class="hero-metrics">
-              <div class="metric">
-                <span class="metric-val">06</span>
-                <span class="metric-lbl">Tuần thực hành</span>
+              <div>
+                <div class="metric-val">06</div>
+                <div class="metric-lbl">Tuần thực hành</div>
               </div>
-              <div class="metric">
-                <span class="metric-val">08</span>
-                <span class="metric-lbl">Tiêu chí rubric</span>
+              <div>
+                <div class="metric-val">08</div>
+                <div class="metric-lbl">Tiêu chí rubric</div>
               </div>
-              <div class="metric">
-                <span class="metric-val">10.0</span>
-                <span class="metric-lbl">Thang điểm tối đa</span>
+              <div>
+                <div class="metric-val">10.0</div>
+                <div class="metric-lbl">Điểm tối đa</div>
               </div>
             </div>
           </div>
 
-          <!-- Right Bento Stack: Portrait + Student ID -->
+          <!-- Right column: Soft Arched Portrait + Dusk ID Card -->
           <div class="hero-side">
             <div class="portrait-card reveal d1">
-              <div class="portrait-crop">
+              <div class="portrait-inner">
                 <img src="avatar.jpg" alt="Ảnh đại diện Nguyễn Thị Linh" />
                 <span class="portrait-badge">Nhật Bản học · K70B</span>
               </div>
             </div>
 
             <div class="id-card reveal d2">
-              <div class="id-row-top">
+              <div class="id-top">
                 <span class="id-chip">Thông tin sinh viên</span>
-                <span class="id-term">Học kỳ I · 2026–2027</span>
+                <span class="id-term">HK I · 2026–2027</span>
               </div>
               <div class="id-grid">
-                <div class="id-item">
-                  <small>MSV</small>
-                  <span>25031187</span>
-                </div>
-                <div class="id-item">
-                  <small>Lớp</small>
-                  <span>K70B</span>
-                </div>
-                <div class="id-item full">
-                  <small>Trường</small>
-                  <span>Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQGHN</span>
-                </div>
-                <div class="id-item full">
-                  <small>Học phần</small>
-                  <span>Nhập môn Công nghệ số và Trí tuệ Nhân tạo</span>
-                </div>
+                <div class="id-item"><small>MSV</small><span>25031187</span></div>
+                <div class="id-item"><small>Lớp</small><span>K70B</span></div>
+                <div class="id-item full"><small>Trường</small><span>Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQGHN</span></div>
+                <div class="id-item full"><small>Học phần</small><span>Nhập môn Công nghệ số và Trí tuệ Nhân tạo</span></div>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Rolling Sunlit Meadow & Wildflowers SVG Artwork -->
+      <svg class="meadow-backdrop" viewBox="0 0 1440 280" preserveAspectRatio="xMidYMax slice" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c3dcb7" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#a2ca97" stop-opacity="0.9"/>
+          </linearGradient>
+          <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#a8cf9d" stop-opacity="0.88"/>
+            <stop offset="100%" stop-color="#7eb179" stop-opacity="0.95"/>
+          </linearGradient>
+          <linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#84b67d"/>
+            <stop offset="100%" stop-color="#5a915e"/>
+          </linearGradient>
+          <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.95"/>
+            <stop offset="48%" stop-color="#ffd0a6" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#ffd0a6" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Soft glowing sunset sun -->
+        <circle cx="1090" cy="118" r="110" fill="url(#sunGlow)"/>
+        <!-- Layered soft meadow hills -->
+        <path d="M0 175 C240 120 460 198 760 148 C1040 100 1240 155 1440 125 L1440 280 L0 280 Z" fill="url(#hill1)"/>
+        <path d="M0 205 C260 158 520 226 840 182 C1100 146 1280 196 1440 168 L1440 280 L0 280 Z" fill="url(#hill2)"/>
+        <path d="M0 232 C310 196 620 250 960 212 C1180 188 1340 218 1440 205 L1440 280 L0 280 Z" fill="url(#hill3)"/>
+        <!-- Delicate meadow wildflowers -->
+        <g stroke="#4a7d50" stroke-width="1.3" stroke-linecap="round">
+          <path d="M120 232 Q118 205 110 190"/><path d="M168 236 Q172 212 178 198"/>
+          <path d="M292 228 Q294 202 288 188"/><path d="M460 236 Q456 214 462 200"/>
+          <path d="M895 224 Q890 200 898 186"/><path d="M1180 218 Q1184 196 1176 182"/>
+          <path d="M1276 226 Q1272 202 1282 188"/><path d="M1352 222 Q1356 202 1350 188"/>
+        </g>
+        <g>
+          <circle cx="110" cy="188" r="5" fill="#fff5e6"/><circle cx="110" cy="188" r="2.1" fill="#e9a957"/>
+          <circle cx="178" cy="196" r="5.5" fill="#ffd6e0"/><circle cx="178" cy="196" r="2.2" fill="#e59d5e"/>
+          <circle cx="288" cy="186" r="4.8" fill="#ffe2c8"/><circle cx="288" cy="186" r="2" fill="#d9756c"/>
+          <circle cx="462" cy="198" r="5" fill="#fff8eb"/><circle cx="462" cy="198" r="2" fill="#e9a957"/>
+          <circle cx="898" cy="184" r="5.5" fill="#ffd6e0"/><circle cx="898" cy="184" r="2.2" fill="#e9a957"/>
+          <circle cx="1176" cy="180" r="5.2" fill="#fff5e6"/><circle cx="1176" cy="180" r="2.1" fill="#d9756c"/>
+          <circle cx="1282" cy="186" r="5.8" fill="#ffd6e0"/><circle cx="1282" cy="186" r="2.3" fill="#e9a957"/>
+          <circle cx="1350" cy="186" r="4.6" fill="#ffe6b8"/><circle cx="1350" cy="186" r="2" fill="#d9756c"/>
+        </g>
+      </svg>
+
+      <!-- Gentle wave seamlessly blending into Overview -->
+      <svg class="hero-wave" viewBox="0 0 1440 64" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M0 34 C280 68 560 0 880 34 C1140 60 1320 20 1440 30 L1440 64 L0 64 Z" fill="#f3f8ef"/>
+      </svg>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════
-         OVERVIEW BENTO (About + Skills + Horizontal Journey)
+         OVERVIEW BENTO (About + Skills + Horizontal 6-Step Journey)
     ════════════════════════════════════════════════════════════ -->
     <section class="band" id="overview" aria-labelledby="overview-title">
       <div class="wrap">
         <div class="sec-head reveal">
           <div>
-            <div class="sec-tag">Tổng quan học phần</div>
+            <div class="sec-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 0 0-16 0c0 4.5 4 8 8 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Tổng quan học phần
+            </div>
             <h2 class="sec-title" id="overview-title">Hành trình &amp; Năng lực số</h2>
           </div>
-          <p class="sec-sub">Từ quản lý dữ liệu khoa học đến ứng dụng AI sáng tạo và có trách nhiệm trong học tập tại trường đại học.</p>
+          <p class="sec-sub">Từ quản lý dữ liệu khoa học đến ứng dụng AI sáng tạo, tỉnh táo và có trách nhiệm trong học tập đại học.</p>
         </div>
 
         <div class="bento-grid">
-          <!-- About Card -->
           <div class="bento-card bento-about reveal">
             <div>
               <h3>Mục tiêu &amp; ý nghĩa của e-Portfolio</h3>
               <p>
-                Portfolio này được xây dựng như một không gian trình bày mạch lạc và trực quan cho toàn bộ 6 nhiệm vụ thực hành của học phần <strong>Nhập môn Công nghệ số và Trí tuệ Nhân tạo</strong> tại Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQGHN.
+                Portfolio này lưu giữ trọn vẹn 6 nhiệm vụ thực hành của học phần <strong>Nhập môn Công nghệ số và Trí tuệ Nhân tạo</strong> tại Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQGHN. Mỗi phần đều được trình bày dịu mắt, rõ ràng và thuận tiện theo dõi.
               </p>
               <p>
-                Mỗi tuần là một bước tiến rõ rệt — từ sắp xếp tệp tin ngăn nắp, tìm kiếm và kiểm chứng nguồn học thuật, tối ưu hóa câu lệnh Prompt, cộng tác trực tuyến cho đến thiết kế nội dung số và thực hành liêm chính AI.
+                Từng tuần trôi qua như một nấc thang trưởng thành — từ sắp xếp tệp tin ngăn nắp, tìm kiếm và kiểm chứng nguồn học thuật, tối ưu câu lệnh Prompt, hợp tác trực tuyến đến sáng tạo nội dung số và thực hành đạo đức AI.
               </p>
             </div>
             <div class="goal-chips">
@@ -1490,100 +1492,55 @@
             </div>
           </div>
 
-          <!-- High-Contrast Dark Skills Panel -->
           <div class="bento-card bento-skills reveal d1">
             <h3>Năng lực tích lũy sau 6 tuần</h3>
             <p class="sub">Mức độ tự tin khi áp dụng vào học tập &amp; nghiên cứu</p>
             <div class="meter-list">
-              <div>
-                <div class="meter-top"><span>Google Workspace</span><b>92%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="92"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Quản lý tệp &amp; dữ liệu</span><b>90%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="90"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Prompt Engineering</span><b>88%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="88"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Đạo đức &amp; AI có trách nhiệm</span><b>87%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="87"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Tìm kiếm học thuật</span><b>85%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="85"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Đánh giá thông tin</span><b>84%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="84"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Thiết kế nội dung số</span><b>82%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="82"></div></div>
-              </div>
-              <div>
-                <div class="meter-top"><span>Tư duy phản biện số</span><b>80%</b></div>
-                <div class="meter-track"><div class="meter-fill" data-width="80"></div></div>
-              </div>
+              <div><div class="meter-top"><span>Google Workspace</span><b>92%</b></div><div class="meter-track"><div class="meter-fill" data-width="92"></div></div></div>
+              <div><div class="meter-top"><span>Quản lý tệp &amp; dữ liệu</span><b>90%</b></div><div class="meter-track"><div class="meter-fill" data-width="90"></div></div></div>
+              <div><div class="meter-top"><span>Prompt Engineering</span><b>88%</b></div><div class="meter-track"><div class="meter-fill" data-width="88"></div></div></div>
+              <div><div class="meter-top"><span>Đạo đức &amp; AI có trách nhiệm</span><b>87%</b></div><div class="meter-track"><div class="meter-fill" data-width="87"></div></div></div>
+              <div><div class="meter-top"><span>Tìm kiếm học thuật</span><b>85%</b></div><div class="meter-track"><div class="meter-fill" data-width="85"></div></div></div>
+              <div><div class="meter-top"><span>Đánh giá thông tin</span><b>84%</b></div><div class="meter-track"><div class="meter-fill" data-width="84"></div></div></div>
+              <div><div class="meter-top"><span>Thiết kế nội dung số</span><b>82%</b></div><div class="meter-track"><div class="meter-fill" data-width="82"></div></div></div>
+              <div><div class="meter-top"><span>Tư duy phản biện số</span><b>80%</b></div><div class="meter-track"><div class="meter-fill" data-width="80"></div></div></div>
             </div>
           </div>
 
-          <!-- Horizontal 6-Step Journey Ribbon -->
           <div class="journey-ribbon reveal d2" aria-label="Lộ trình 6 tuần">
-            <a class="journey-step w1" href="#week-1">
-              <span class="step-code">Tuần 01</span>
-              <span class="step-title">Quản lý Tệp &amp; Thư mục</span>
-              <span class="step-hint">Xem báo cáo →</span>
-            </a>
-            <a class="journey-step w2" href="#week-2">
-              <span class="step-code">Tuần 02</span>
-              <span class="step-title">Tìm kiếm &amp; Đánh giá</span>
-              <span class="step-hint">Xem báo cáo →</span>
-            </a>
-            <a class="journey-step w3" href="#week-3">
-              <span class="step-code">Tuần 03</span>
-              <span class="step-title">Viết Prompt Hiệu quả</span>
-              <span class="step-hint">Xem báo cáo →</span>
-            </a>
-            <a class="journey-step w4" href="#week-4">
-              <span class="step-code">Tuần 04</span>
-              <span class="step-title">Hợp tác Trực tuyến</span>
-              <span class="step-hint">Xem báo cáo →</span>
-            </a>
-            <a class="journey-step w5" href="#week-5">
-              <span class="step-code">Tuần 05</span>
-              <span class="step-title">Sáng tạo Nội dung AI</span>
-              <span class="step-hint">Xem 2 phần →</span>
-            </a>
-            <a class="journey-step w6" href="#week-6">
-              <span class="step-code">Tuần 06</span>
-              <span class="step-title">AI có Trách nhiệm</span>
-              <span class="step-hint">Xem báo cáo →</span>
-            </a>
+            <a class="journey-step w1" href="#week-1"><span class="step-code">Tuần 01</span><span class="step-title">Quản lý Tệp &amp; Thư mục</span><span class="step-hint">Xem báo cáo →</span></a>
+            <a class="journey-step w2" href="#week-2"><span class="step-code">Tuần 02</span><span class="step-title">Tìm kiếm &amp; Đánh giá</span><span class="step-hint">Xem báo cáo →</span></a>
+            <a class="journey-step w3" href="#week-3"><span class="step-code">Tuần 03</span><span class="step-title">Viết Prompt Hiệu quả</span><span class="step-hint">Xem báo cáo →</span></a>
+            <a class="journey-step w4" href="#week-4"><span class="step-code">Tuần 04</span><span class="step-title">Hợp tác Trực tuyến</span><span class="step-hint">Xem báo cáo →</span></a>
+            <a class="journey-step w5" href="#week-5"><span class="step-code">Tuần 05</span><span class="step-title">Sáng tạo Nội dung AI</span><span class="step-hint">Xem 2 phần →</span></a>
+            <a class="journey-step w6" href="#week-6"><span class="step-code">Tuần 06</span><span class="step-title">AI có Trách nhiệm</span><span class="step-hint">Xem báo cáo →</span></a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════
-         6-WEEK VERTICAL PDF SHOWCASE (Sticky Side Rail + Clean PDFs)
+         6-WEEK VERTICAL PDF SHOWCASE
     ════════════════════════════════════════════════════════════ -->
     <section id="showcase" aria-labelledby="showcase-title">
       <div class="wrap">
         <div class="sec-head reveal">
           <div>
-            <div class="sec-tag">Hồ sơ thực hành</div>
+            <div class="sec-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"/></svg>
+              Hồ sơ thực hành
+            </div>
             <h2 class="sec-title" id="showcase-title">6 Bài tập trải dọc</h2>
           </div>
-          <p class="sec-sub">Từng báo cáo được mở rộng tối đa theo chiều dọc, sạch gọn và liền mạch để thuận tiện theo dõi từng trang.</p>
+          <p class="sec-sub">Toàn bộ báo cáo được trình bày rộng thoáng theo chiều dọc, êm mắt và liền mạch trên từng trang giấy.</p>
         </div>
 
         <div class="showcase-layout">
-          <!-- Sticky vertical chapter rail -->
           <aside class="side-rail" aria-label="Điều hướng nhanh 6 tuần">
-            <div class="rail-head">Danh mục 6 tuần</div>
+            <div class="rail-head">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6l2.8 2.8M2 12h4m12 0h4"/></svg>
+              6 Tuần học
+            </div>
             <a class="rail-link w1 active" href="#week-1"><span class="rail-num">01</span>Quản lý tệp</a>
             <a class="rail-link w2" href="#week-2"><span class="rail-num">02</span>Tìm kiếm</a>
             <a class="rail-link w3" href="#week-3"><span class="rail-num">03</span>Prompt AI</a>
@@ -1592,11 +1549,11 @@
             <a class="rail-link w6" href="#week-6"><span class="rail-num">06</span>Đạo đức AI</a>
           </aside>
 
-          <!-- Vertical stack of 6 clean PDF exhibition cards -->
           <div class="docs-stack">
             <!-- TUẦN 1 -->
             <article class="doc-card w1 reveal" id="week-1" aria-labelledby="wk1-title">
               <div class="doc-banner">
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 01 · Nền tảng dữ liệu</span>
                   <h3 class="doc-title" id="wk1-title">Quản lý Tệp &amp; Thư mục</h3>
@@ -1604,15 +1561,10 @@
                 <a class="doc-open-btn" href="b1.pdf" target="_blank" rel="noopener">Mở toàn trang ↗</a>
               </div>
               <div class="doc-body">
-                <p class="doc-desc">
-                  Thực hành xây dựng cấu trúc thư mục khoa học: tổ chức, đặt tên, sao chép, di chuyển và phân loại tệp theo quy tắc nhất quán. Báo cáo kèm ảnh minh họa và giải thích tư duy thiết kế không gian dữ liệu cá nhân.
-                </p>
+                <p class="doc-desc">Thực hành xây dựng cấu trúc thư mục khoa học: tổ chức, đặt tên, sao chép, di chuyển và phân loại tệp theo quy tắc nhất quán. Báo cáo kèm ảnh minh họa và giải thích tư duy thiết kế không gian dữ liệu cá nhân.</p>
                 <div class="doc-row">
                   <div class="doc-tags">
-                    <span class="doc-tag">File Explorer</span>
-                    <span class="doc-tag">Quy tắc đặt tên</span>
-                    <span class="doc-tag">Cấu trúc thư mục</span>
-                    <span class="doc-tag">Tổ chức dữ liệu</span>
+                    <span class="doc-tag">File Explorer</span><span class="doc-tag">Quy tắc đặt tên</span><span class="doc-tag">Cấu trúc thư mục</span><span class="doc-tag">Tổ chức dữ liệu</span>
                   </div>
                 </div>
                 <div class="pdf-stage">
@@ -1624,6 +1576,7 @@
             <!-- TUẦN 2 -->
             <article class="doc-card w2 reveal" id="week-2" aria-labelledby="wk2-title">
               <div class="doc-banner">
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 02 · Khai thác học thuật</span>
                   <h3 class="doc-title" id="wk2-title">Tìm kiếm &amp; Đánh giá Thông tin</h3>
@@ -1631,15 +1584,10 @@
                 <a class="doc-open-btn" href="b2.pdf" target="_blank" rel="noopener">Mở toàn trang ↗</a>
               </div>
               <div class="doc-body">
-                <p class="doc-desc">
-                  Sử dụng các toán tử tìm kiếm nâng cao như <em>site:</em>, <em>filetype:</em> và dấu ngoặc kép để tìm kiếm chính xác. Ghi lại, chụp màn hình và phân tích chất lượng, độ tin cậy của nguồn thông tin học thuật.
-                </p>
+                <p class="doc-desc">Sử dụng các toán tử tìm kiếm nâng cao như <em>site:</em>, <em>filetype:</em> và dấu ngoặc kép để tìm kiếm chính xác. Ghi lại, chụp màn hình và phân tích chất lượng, độ tin cậy của nguồn thông tin học thuật.</p>
                 <div class="doc-row">
                   <div class="doc-tags">
-                    <span class="doc-tag">Google Scholar</span>
-                    <span class="doc-tag">Toán tử nâng cao</span>
-                    <span class="doc-tag">Đánh giá nguồn</span>
-                    <span class="doc-tag">Thông tin học thuật</span>
+                    <span class="doc-tag">Google Scholar</span><span class="doc-tag">Toán tử nâng cao</span><span class="doc-tag">Đánh giá nguồn</span><span class="doc-tag">Thông tin học thuật</span>
                   </div>
                 </div>
                 <div class="pdf-stage">
@@ -1651,6 +1599,7 @@
             <!-- TUẦN 3 -->
             <article class="doc-card w3 reveal" id="week-3" aria-labelledby="wk3-title">
               <div class="doc-banner">
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 03 · Tương tác cùng AI</span>
                   <h3 class="doc-title" id="wk3-title">Viết Prompt Hiệu quả</h3>
@@ -1658,15 +1607,10 @@
                 <a class="doc-open-btn" href="b3.pdf" target="_blank" rel="noopener">Mở toàn trang ↗</a>
               </div>
               <div class="doc-body">
-                <p class="doc-desc">
-                  Thử nghiệm 3 tác vụ học ngoại ngữ với ChatGPT ở nhiều cấp độ câu lệnh: từ đơn giản đến Prompt Engineering chuyên sâu (vai trò, bối cảnh, Bloom's Taxonomy). So sánh chất lượng phản hồi và phân tích cơ chế AI.
-                </p>
+                <p class="doc-desc">Thử nghiệm 3 tác vụ học ngoại ngữ với ChatGPT ở nhiều cấp độ câu lệnh: từ đơn giản đến Prompt Engineering chuyên sâu (vai trò, bối cảnh, Bloom's Taxonomy). So sánh chất lượng phản hồi và phân tích cơ chế AI.</p>
                 <div class="doc-row">
                   <div class="doc-tags">
-                    <span class="doc-tag">ChatGPT</span>
-                    <span class="doc-tag">Prompt Engineering</span>
-                    <span class="doc-tag">Role Prompting</span>
-                    <span class="doc-tag">Bloom's Taxonomy</span>
+                    <span class="doc-tag">ChatGPT</span><span class="doc-tag">Prompt Engineering</span><span class="doc-tag">Role Prompting</span><span class="doc-tag">Bloom's Taxonomy</span>
                   </div>
                 </div>
                 <div class="pdf-stage">
@@ -1678,6 +1622,7 @@
             <!-- TUẦN 4 -->
             <article class="doc-card w4 reveal" id="week-4" aria-labelledby="wk4-title">
               <div class="doc-banner">
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 04 · Làm việc nhóm số</span>
                   <h3 class="doc-title" id="wk4-title">Hợp tác Trực tuyến</h3>
@@ -1685,15 +1630,10 @@
                 <a class="doc-open-btn" href="b4.pdf" target="_blank" rel="noopener">Mở toàn trang ↗</a>
               </div>
               <div class="doc-body">
-                <p class="doc-desc">
-                  Thực hiện dự án nhóm về ảnh hưởng của mạng xã hội đến năng suất học tập với Google Docs (gợi ý chỉnh sửa, bình luận, lịch sử phiên bản), Google Drive, Zalo nhóm và Google Forms thu thập khảo sát.
-                </p>
+                <p class="doc-desc">Thực hiện dự án nhóm về ảnh hưởng của mạng xã hội đến năng suất học tập với Google Docs (gợi ý chỉnh sửa, bình luận, lịch sử phiên bản), Google Drive, Zalo nhóm và Google Forms thu thập khảo sát.</p>
                 <div class="doc-row">
                   <div class="doc-tags">
-                    <span class="doc-tag">Google Docs</span>
-                    <span class="doc-tag">Google Drive</span>
-                    <span class="doc-tag">Zalo nhóm</span>
-                    <span class="doc-tag">Google Forms</span>
+                    <span class="doc-tag">Google Docs</span><span class="doc-tag">Google Drive</span><span class="doc-tag">Zalo nhóm</span><span class="doc-tag">Google Forms</span>
                   </div>
                 </div>
                 <div class="pdf-stage">
@@ -1702,9 +1642,10 @@
               </div>
             </article>
 
-            <!-- TUẦN 5 (Single refined viewer toggling b5 & b5(a) seamlessly) -->
+            <!-- TUẦN 5 (1 khung xem duy nhất, chuyển mượt b5 & b5(a)) -->
             <article class="doc-card w5 reveal" id="week-5" aria-labelledby="wk5-title">
               <div class="doc-banner">
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 05 · Thiết kế &amp; AI tạo sinh</span>
                   <h3 class="doc-title" id="wk5-title">Sáng tạo Nội dung với AI</h3>
@@ -1712,15 +1653,10 @@
                 <a class="doc-open-btn" id="wk5-open" href="b5.pdf" target="_blank" rel="noopener">Mở toàn trang ↗</a>
               </div>
               <div class="doc-body">
-                <p class="doc-desc">
-                  Thiết kế Infographic A4 chủ đề <em>“Responsible Use of AI in Academic Learning”</em>, kết hợp ChatGPT để xây dựng nội dung và Canva AI để hoàn thiện bố cục trực quan, phù hợp với sinh viên Việt Nam.
-                </p>
+                <p class="doc-desc">Thiết kế Infographic A4 chủ đề <em>“Responsible Use of AI in Academic Learning”</em>, kết hợp ChatGPT để xây dựng nội dung và Canva AI để hoàn thiện bố cục trực quan, phù hợp với sinh viên Việt Nam.</p>
                 <div class="doc-row">
                   <div class="doc-tags">
-                    <span class="doc-tag">ChatGPT</span>
-                    <span class="doc-tag">Canva AI</span>
-                    <span class="doc-tag">Infographic A4</span>
-                    <span class="doc-tag">Nội dung số</span>
+                    <span class="doc-tag">ChatGPT</span><span class="doc-tag">Canva AI</span><span class="doc-tag">Infographic A4</span><span class="doc-tag">Nội dung số</span>
                   </div>
                   <div class="doc-switch" role="tablist" aria-label="Chuyển đổi nội dung Tuần 5">
                     <button class="doc-tab active" type="button" role="tab" aria-selected="true" data-src="b5.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" data-href="b5.pdf">Báo cáo</button>
@@ -1736,6 +1672,7 @@
             <!-- TUẦN 6 -->
             <article class="doc-card w6 reveal" id="week-6" aria-labelledby="wk6-title">
               <div class="doc-banner">
+                <svg class="banner-bloom" viewBox="0 0 100 100" fill="#fff" aria-hidden="true"><g transform="translate(50,50)"><ellipse cy="-22" rx="11" ry="19" transform="rotate(0)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-22" rx="11" ry="19" transform="rotate(288)"/><circle r="9" opacity="0.6"/></g></svg>
                 <div class="doc-banner-left">
                   <span class="doc-kicker">Tuần 06 · Liêm chính học thuật</span>
                   <h3 class="doc-title" id="wk6-title">AI có Trách nhiệm &amp; Đạo đức</h3>
@@ -1743,15 +1680,10 @@
                 <a class="doc-open-btn" href="b6.pdf" target="_blank" rel="noopener">Mở toàn trang ↗</a>
               </div>
               <div class="doc-body">
-                <p class="doc-desc">
-                  Nghiên cứu chính sách sử dụng AI của ĐHQGHN và Trường Đại học Khoa học Xã hội và Nhân văn. Chuẩn bị bài thuyết trình về ứng dụng AI trong giáo dục và xây dựng bộ nguyên tắc đạo đức AI cá nhân.
-                </p>
+                <p class="doc-desc">Nghiên cứu chính sách sử dụng AI của ĐHQGHN và Trường Đại học Khoa học Xã hội và Nhân văn. Chuẩn bị bài thuyết trình về ứng dụng AI trong giáo dục và xây dựng bộ nguyên tắc đạo đức AI cá nhân.</p>
                 <div class="doc-row">
                   <div class="doc-tags">
-                    <span class="doc-tag">Đạo đức AI</span>
-                    <span class="doc-tag">Chính sách học thuật</span>
-                    <span class="doc-tag">Nguyên tắc cá nhân</span>
-                    <span class="doc-tag">Tư duy phản biện</span>
+                    <span class="doc-tag">Đạo đức AI</span><span class="doc-tag">Chính sách học thuật</span><span class="doc-tag">Nguyên tắc cá nhân</span><span class="doc-tag">Tư duy phản biện</span>
                   </div>
                 </div>
                 <div class="pdf-stage">
@@ -1771,7 +1703,10 @@
       <div class="wrap">
         <div class="sec-head reveal">
           <div>
-            <div class="sec-tag">Khung đánh giá</div>
+            <div class="sec-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              Khung đánh giá
+            </div>
             <h2 class="sec-title" id="rubric-title">Tiêu chí Rubric</h2>
           </div>
           <p class="sec-sub">Tổng hợp 8 tiêu chí cấu thành điểm số toàn diện của học phần.</p>
@@ -1790,77 +1725,21 @@
           </div>
 
           <div class="rubric-list reveal d1">
-            <div class="r-row top">
-              <span class="r-idx">01</span>
-              <div>
-                <div class="r-title">Thiết kế &amp; Cấu trúc Portfolio</div>
-                <div class="r-desc">Bố cục sáng tạo, hiện đại; tích hợp đa phương tiện mượt mà và tối ưu trải nghiệm đọc.</div>
-              </div>
-              <span class="r-pts">3 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">02</span>
-              <div>
-                <div class="r-title">Nhiệm vụ 1: Quản lý tệp &amp; thư mục</div>
-                <div class="r-desc">Cấu trúc khoa học, quy tắc đặt tên sáng tạo và giải thích rõ cách tổ chức dữ liệu.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">03</span>
-              <div>
-                <div class="r-title">Nhiệm vụ 2: Tìm kiếm &amp; đánh giá thông tin</div>
-                <div class="r-desc">Sử dụng linh hoạt 4+ toán tử; phân tích sâu chiến lược tìm kiếm và kiểm chứng nguồn tin.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">04</span>
-              <div>
-                <div class="r-title">Nhiệm vụ 3: Viết Prompt hiệu quả</div>
-                <div class="r-desc">Thành thạo Prompt Engineering; so sánh sâu sắc cơ chế phản hồi của AI giữa các cấp độ.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">05</span>
-              <div>
-                <div class="r-title">Nhiệm vụ 4: Hợp tác trực tuyến</div>
-                <div class="r-desc">Tích hợp tính năng cộng tác nâng cao; mô tả rõ quy trình tối ưu làm việc nhóm.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">06</span>
-              <div>
-                <div class="r-title">Nhiệm vụ 5: Sáng tạo nội dung AI</div>
-                <div class="r-desc">Sản phẩm chuyên nghiệp, sáng tạo; kết hợp khéo léo công cụ AI và biên tập cá nhân.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">07</span>
-              <div>
-                <div class="r-title">Nhiệm vụ 6: AI có trách nhiệm</div>
-                <div class="r-desc">Bộ nguyên tắc chi tiết, tư duy phản biện cao trước các thách thức đạo đức AI.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
-            <div class="r-row">
-              <span class="r-idx">08</span>
-              <div>
-                <div class="r-title">Tổng kết &amp; Tự đánh giá</div>
-                <div class="r-desc">Phân tích sâu sắc sự trưởng thành và kế hoạch áp dụng kỹ năng trong tương lai.</div>
-              </div>
-              <span class="r-pts">1 điểm</span>
-            </div>
+            <div class="r-row top"><span class="r-idx">01</span><div><div class="r-title">Thiết kế &amp; Cấu trúc Portfolio</div><div class="r-desc">Bố cục sáng tạo, mềm mại; tích hợp đa phương tiện mượt mà và tối ưu trải nghiệm đọc.</div></div><span class="r-pts">3 điểm</span></div>
+            <div class="r-row"><span class="r-idx">02</span><div><div class="r-title">Nhiệm vụ 1: Quản lý tệp &amp; thư mục</div><div class="r-desc">Cấu trúc khoa học, quy tắc đặt tên sáng tạo và giải thích rõ cách tổ chức dữ liệu.</div></div><span class="r-pts">1 điểm</span></div>
+            <div class="r-row"><span class="r-idx">03</span><div><div class="r-title">Nhiệm vụ 2: Tìm kiếm &amp; đánh giá thông tin</div><div class="r-desc">Sử dụng linh hoạt 4+ toán tử; phân tích sâu chiến lược tìm kiếm và kiểm chứng nguồn tin.</div></div><span class="r-pts">1 điểm</span></div>
+            <div class="r-row"><span class="r-idx">04</span><div><div class="r-title">Nhiệm vụ 3: Viết Prompt hiệu quả</div><div class="r-desc">Thành thạo Prompt Engineering; so sánh sâu sắc cơ chế phản hồi của AI giữa các cấp độ.</div></div><span class="r-pts">1 điểm</span></div>
+            <div class="r-row"><span class="r-idx">05</span><div><div class="r-title">Nhiệm vụ 4: Hợp tác trực tuyến</div><div class="r-desc">Tích hợp tính năng cộng tác nâng cao; mô tả rõ quy trình tối ưu làm việc nhóm.</div></div><span class="r-pts">1 điểm</span></div>
+            <div class="r-row"><span class="r-idx">06</span><div><div class="r-title">Nhiệm vụ 5: Sáng tạo nội dung AI</div><div class="r-desc">Sản phẩm chuyên nghiệp, sáng tạo; kết hợp khéo léo công cụ AI và biên tập cá nhân.</div></div><span class="r-pts">1 điểm</span></div>
+            <div class="r-row"><span class="r-idx">07</span><div><div class="r-title">Nhiệm vụ 6: AI có trách nhiệm</div><div class="r-desc">Bộ nguyên tắc chi tiết, tư duy phản biện cao trước các thách thức đạo đức AI.</div></div><span class="r-pts">1 điểm</span></div>
+            <div class="r-row"><span class="r-idx">08</span><div><div class="r-title">Tổng kết &amp; Tự đánh giá</div><div class="r-desc">Phân tích sâu sắc sự trưởng thành và kế hoạch áp dụng kỹ năng trong tương lai.</div></div><span class="r-pts">1 điểm</span></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════
-         REFLECTION
+         REFLECTION — Warm Sunset Dusk
     ════════════════════════════════════════════════════════════ -->
     <section id="reflection" aria-labelledby="reflection-title">
       <div class="wrap">
@@ -1873,42 +1752,16 @@
         </div>
 
         <div class="ref-grid">
-          <div class="ref-card reveal">
-            <span class="ref-kicker">01 · Nhận thức</span>
-            <h4>Điều tôi đã học được</h4>
-            <p>Công nghệ số không chỉ là dùng phần mềm, mà là tư duy hệ thống. Từ sắp xếp dữ liệu đến khai thác AI, mỗi kỹ năng đều có nền tảng rõ ràng và tính ứng dụng thực tiễn cao.</p>
-          </div>
-          <div class="ref-card reveal d1">
-            <span class="ref-kicker">02 · Thử thách</span>
-            <h4>Khó khăn lớn nhất</h4>
-            <p>Viết Prompt Engineering hiệu quả đòi hỏi hiểu đúng nhu cầu của bản thân lẫn cách AI xử lý ngữ cảnh. Quá trình so sánh nhiều phiên bản rèn luyện sự kiên nhẫn và tư duy phân tích.</p>
-          </div>
-          <div class="ref-card reveal d2">
-            <span class="ref-kicker">03 · Ứng dụng</span>
-            <h4>Dự định tương lai</h4>
-            <p>Tiếp tục vận dụng toán tử tìm kiếm học thuật trong nghiên cứu ngành Nhật Bản học, kết hợp AI để luyện ngoại ngữ và luôn giữ vững chuẩn mực liêm chính học thuật.</p>
-          </div>
-          <div class="ref-card reveal">
-            <span class="ref-kicker">04 · Cốt lõi</span>
-            <h4>Bài học quý giá nhất</h4>
-            <p>AI mở rộng tốc độ và ý tưởng, nhưng con người vẫn luôn là trung tâm. Biết đặt câu hỏi đúng, phản biện thông tin và chịu trách nhiệm với sản phẩm là điều máy móc không thay thế được.</p>
-          </div>
-          <div class="ref-card reveal d1">
-            <span class="ref-kicker">05 · Dấu ấn</span>
-            <h4>Thành tựu nổi bật</h4>
-            <p>Hoàn thành trọn vẹn 6 bài tập với tinh thần chỉn chu, đặc biệt là dự án hợp tác nhóm trực tuyến và ấn phẩm Infographic kết hợp giữa ChatGPT và Canva AI ở Tuần 5.</p>
-          </div>
-          <div class="ref-card reveal d2">
-            <span class="ref-kicker">06 · Giao thoa</span>
-            <h4>Ngôn ngữ &amp; Công nghệ</h4>
-            <p>Việc học ngoại ngữ và khoa học xã hội không tách rời công nghệ. Khi kết hợp đúng cách, công nghệ trở thành trợ lực giúp học nhanh hơn, sâu hơn và sáng tạo hơn.</p>
-          </div>
+          <div class="ref-card reveal"><span class="ref-kicker">01 · Nhận thức</span><h4>Điều tôi đã học được</h4><p>Công nghệ số không chỉ là dùng phần mềm, mà là tư duy hệ thống. Từ sắp xếp dữ liệu đến khai thác AI, mỗi kỹ năng đều có nền tảng rõ ràng và tính ứng dụng thực tiễn cao.</p></div>
+          <div class="ref-card reveal d1"><span class="ref-kicker">02 · Thử thách</span><h4>Khó khăn lớn nhất</h4><p>Viết Prompt Engineering hiệu quả đòi hỏi hiểu đúng nhu cầu của bản thân lẫn cách AI xử lý ngữ cảnh. Quá trình so sánh nhiều phiên bản rèn luyện sự kiên nhẫn và tư duy phân tích.</p></div>
+          <div class="ref-card reveal d2"><span class="ref-kicker">03 · Ứng dụng</span><h4>Dự định tương lai</h4><p>Tiếp tục vận dụng toán tử tìm kiếm học thuật trong nghiên cứu ngành Nhật Bản học, kết hợp AI để luyện ngoại ngữ và luôn giữ vững chuẩn mực liêm chính học thuật.</p></div>
+          <div class="ref-card reveal"><span class="ref-kicker">04 · Cốt lõi</span><h4>Bài học quý giá nhất</h4><p>AI mở rộng tốc độ và ý tưởng, nhưng con người vẫn luôn là trung tâm. Biết đặt câu hỏi đúng, phản biện thông tin và chịu trách nhiệm với sản phẩm là điều máy móc không thay thế được.</p></div>
+          <div class="ref-card reveal d1"><span class="ref-kicker">05 · Dấu ấn</span><h4>Thành tựu nổi bật</h4><p>Hoàn thành trọn vẹn 6 bài tập với tinh thần chỉn chu, đặc biệt là dự án hợp tác nhóm trực tuyến và ấn phẩm Infographic kết hợp giữa ChatGPT và Canva AI ở Tuần 5.</p></div>
+          <div class="ref-card reveal d2"><span class="ref-kicker">06 · Giao thoa</span><h4>Ngôn ngữ &amp; Công nghệ</h4><p>Việc học ngoại ngữ và khoa học xã hội không tách rời công nghệ. Khi kết hợp đúng cách, công nghệ trở thành trợ lực giúp học nhanh hơn, sâu hơn và sáng tạo hơn.</p></div>
         </div>
 
         <div class="quote-block reveal">
-          <blockquote>
-            “Công nghệ số không phải là đích đến, mà là hành trang cho mọi hành trình học tập và khám phá trong tương lai.”
-          </blockquote>
+          <blockquote>“Công nghệ số không phải là đích đến, mà là hành trang cho mọi hành trình học tập và khám phá trong tương lai.”</blockquote>
           <cite>Nguyễn Thị Linh · Nhật Bản học · K70B</cite>
         </div>
       </div>
@@ -1947,9 +1800,6 @@
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
-  <!-- ════════════════════════════════════════════════════════════
-       JAVASCRIPT
-  ════════════════════════════════════════════════════════════ -->
   <script>
   (function () {
     'use strict';
@@ -1972,28 +1822,18 @@
       backTop.classList.toggle('show', y > 520);
 
       let currentSec = '';
-      sections.forEach(s => {
-        if (y >= s.offsetTop - 160) currentSec = s.id;
-      });
-      navLinks.forEach(a => {
-        a.classList.toggle('active', a.getAttribute('href') === '#' + currentSec);
-      });
+      sections.forEach(s => { if (y >= s.offsetTop - 160) currentSec = s.id; });
+      navLinks.forEach(a => { a.classList.toggle('active', a.getAttribute('href') === '#' + currentSec); });
 
       let currentDoc = '';
-      docCards.forEach(c => {
-        if (y >= c.offsetTop - 220) currentDoc = c.id;
-      });
+      docCards.forEach(c => { if (y >= c.offsetTop - 220) currentDoc = c.id; });
       if (currentDoc) {
-        railLinks.forEach(r => {
-          r.classList.toggle('active', r.getAttribute('href') === '#' + currentDoc);
-        });
+        railLinks.forEach(r => { r.classList.toggle('active', r.getAttribute('href') === '#' + currentDoc); });
       }
     }
     window.addEventListener('scroll', onScroll, { passive: true });
 
-    backTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+    backTop.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
     navToggle.addEventListener('click', () => {
       const open = navMenu.classList.toggle('open');
@@ -2021,7 +1861,6 @@
       });
     });
 
-    /* Reveal & animate skill meters */
     const io = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
@@ -2035,7 +1874,6 @@
 
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    /* Week 5 seamless single-viewer tab switcher */
     const wk5Iframe = document.getElementById('wk5-iframe');
     const wk5Open   = document.getElementById('wk5-open');
     const wk5Tabs   = document.querySelectorAll('.doc-tab');
@@ -2057,9 +1895,7 @@
       });
     });
     if (wk5Iframe) {
-      wk5Iframe.addEventListener('load', () => {
-        wk5Iframe.classList.remove('switching');
-      });
+      wk5Iframe.addEventListener('load', () => { wk5Iframe.classList.remove('switching'); });
     }
 
     onScroll();
